@@ -243,13 +243,13 @@ class _LoginScreenState extends State<LoginScreen> {
                       'Belum punya akun? ', // Tambah teks untuk pengguna yang belum punya akun
                       style: TextStyle(color: Colors.grey.shade600),
                     ),
-//                     TextButton(
-//                       onPressed: () => Navigator.push(
-//                         context,
-//                         MaterialPageRoute(
-//                           builder: (_) => const RegisterScreen(),
-//                         ),
-//                       ),
+                    TextButton(
+                      onPressed: () => Navigator.push( // Tambah navigasi ke halaman RegisterScreen saat tombol "Daftar Sekarang" ditekan
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => const RegisterScreen(),
+                        ),
+                      ),
 //                       child: const Text(
 //                         'Daftar Sekarang',
 //                         style: TextStyle(fontWeight: FontWeight.bold),
