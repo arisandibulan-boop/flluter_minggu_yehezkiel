@@ -72,20 +72,20 @@ class _RegisterScreenState extends State<RegisterScreen> {
       // Set loading state menjadi false setelah proses selesai, baik berhasil maupun gagal
       if (mounted) {
         setState(
-//           () => _isLoading = false,
-//         ); // Pastikan widget masih terpasang sebelum memanggil setState untuk menghindari error jika widget sudah tidak ada (misalnya sudah navigasi keluar)
-//       }
-//     }
-//   }
+          () => _isLoading = false,
+        ); 
+      }
+    }
+  }
 
-//   @override
-//   Widget build(BuildContext context) {
-//     return Scaffold(
-//       backgroundColor: Colors.grey.shade100,
-//       appBar: AppBar(
-//         title: const Text(
-//           'Buat Akun Baru',
-//         ), // Judul app bar untuk layar registrasi
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.grey.shade100,
+      appBar: AppBar(
+        title: const Text(
+          'Buat Akun Baru',
+        ), // Judul app bar untuk layar registrasi
 //         backgroundColor: Colors.transparent,
 //         elevation: 0,
 //       ),
