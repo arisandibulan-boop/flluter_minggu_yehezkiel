@@ -22,8 +22,8 @@ class _LoginScreenState extends State<LoginScreen> {
   bool _isLoading = false;
   bool _obscurePassword = true;
 
-//   final _authService =
-//       AuthService(); // Instance AuthService untuk memanggil metode autentikasi
+  final _authService =
+      AuthService(); // Instance AuthService untuk memanggil metode autentikasi
 
 //   @override
 //   void dispose() {
