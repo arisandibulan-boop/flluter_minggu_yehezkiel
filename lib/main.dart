@@ -5,9 +5,9 @@ import 'firebase_options.dart'; // Import konfigurasi Firebase yang dihasilkan o
 import 'screen/dashboard.dart'; // Import layar dashboard setelah login
 import 'screen/login screen.dart'; // Import layar login
 
-// Future<void> main() async {
-//   // Pastikan Flutter binding sudah diinisialisasi sebelum menggunakan Firebase
-//   WidgetsFlutterBinding.ensureInitialized();
+Future<void> main() async {
+  // Pastikan Flutter binding sudah diinisialisasi sebelum menggunakan Firebase
+  WidgetsFlutterBinding.ensureInitialized();
 
 //   // Inisialisasi Firebase dengan opsi yang sesuai untuk platform saat ini
 //   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
