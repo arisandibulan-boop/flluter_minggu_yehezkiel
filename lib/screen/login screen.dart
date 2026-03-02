@@ -210,36 +210,36 @@ class _LoginScreenState extends State<LoginScreen> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                             ),
-//                             child: _isLoading
-//                                 ? const SizedBox(
-//                                     width: 20,
-//                                     height: 20,
-//                                     child: CircularProgressIndicator(
-//                                       strokeWidth: 2,
-//                                       color: Colors.white,
-//                                     ),
-//                                   )
-//                                 : const Text(
-//                                     'Login',
-//                                     style: TextStyle(
-//                                       fontSize: 16,
-//                                       fontWeight: FontWeight.bold,
-//                                     ),
-//                                   ),
-//                           ),
-//                         ],
-//                       ),
-//                     ),
-//                   ),
-//                 ),
+                            child: _isLoading
+                                ? const SizedBox(
+                                    width: 20,
+                                    height: 20,
+                                    child: CircularProgressIndicator(
+                                      strokeWidth: 2,
+                                      color: Colors.white,
+                                    ),
+                                  )
+                                : const Text(
+                                    'Login',
+                                    style: TextStyle(
+                                      fontSize: 16,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
 
-//                 const SizedBox(height: 24),
+                const SizedBox(height: 24),
 
-//                 // register link untuk pengguna baru
-//                 Row(
-//                   mainAxisAlignment: MainAxisAlignment.center,
-//                   children: [
-//                     Text(
+                // register link untuk pengguna baru
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(
 //                       'Belum punya akun? ',
 //                       style: TextStyle(color: Colors.grey.shade600),
 //                     ),
