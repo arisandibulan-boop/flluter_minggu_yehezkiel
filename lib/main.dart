@@ -3,7 +3,7 @@ import 'package:firebase_core/firebase_core.dart'; // Import Firebase Core untuk
 import 'package:firebase_auth/firebase_auth.dart'; // Import Firebase Auth untuk autentikasi
 import 'firebase_options.dart'; // Import konfigurasi Firebase yang dihasilkan oleh FlutterFire CLI
 import 'screen/dashboard.dart'; // Import layar dashboard setelah login
-// import 'screen/login screen.dart'; // Import layar login
+import 'screen/login screen.dart'; // Import layar login
 
 // Future<void> main() async {
 //   // Pastikan Flutter binding sudah diinisialisasi sebelum menggunakan Firebase
