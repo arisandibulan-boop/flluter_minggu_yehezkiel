@@ -50,13 +50,13 @@ class _RegisterScreenState extends State<RegisterScreen> {
             content: Text(
               'Registrasi berhasil! Selamat datang',
             ), // Pesan sukses ketika registrasi berhasil
-//             backgroundColor: Colors.green,
-//           ),
-//         );
-//         Navigator.pop(
-//           context,
-//         ); // Kembali ke layar login setelah registrasi berhasil, navigasi otomatis oleh StreamBuilder di main.dart
-//       }
+            backgroundColor: Colors.green,
+          ),
+        );
+        Navigator.pop(
+          context,
+        ); // Kembali ke layar login setelah registrasi berhasil, navigasi otomatis oleh StreamBuilder di main.dart
+      }
 //     } catch (e) {
 //       // Tangani error yang mungkin terjadi selama proses registrasi, seperti email sudah digunakan atau format email tidak valid
 //       if (mounted) {
