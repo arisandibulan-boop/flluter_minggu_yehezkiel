@@ -38,31 +38,31 @@ class _LoginScreenState extends State<LoginScreen> {
     // Validasi form sebelum melanjutkan
     if (!_formKey.currentState!.validate()) return;
 
-//     setState(() => _isLoading = true);
+    setState(() => _isLoading = true);
 
-//     try {
-//       await _authService.login(
-//         email: _emailController.text,
-//         password: _passwordController.text,
-//       );
-//       // Jika login berhasil, StreamBuilder di main.dart akan otomatis menavigasi ke Dashboard
-//     } catch (e) {
-//       if (mounted) {
-//         ScaffoldMessenger.of(context).showSnackBar(
-//           SnackBar(
-//             content: Text(e.toString()),
-//             backgroundColor: Colors.red.shade700,
-//             behavior: SnackBarBehavior.floating,
-//             shape: RoundedRectangleBorder(
-//               borderRadius: BorderRadius.circular(10),
-//             ),
-//           ),
-//         );
-//       }
-//     } finally {
-//       if (mounted) setState(() => _isLoading = false);
-//     }
-//   }
+    try {
+      await _authService.login(
+        email: _emailController.text,
+        password: _passwordController.text,
+      );
+      // Jika login berhasil, StreamBuilder di main.dart akan otomatis menavigasi ke Dashboard
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(e.toString()),
+            backgroundColor: Colors.red.shade700,
+            behavior: SnackBarBehavior.floating,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(10),
+            ),
+          ),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _isLoading = false);
+    }
+  }
 
 //   @override
 //   Widget build(BuildContext context) {
