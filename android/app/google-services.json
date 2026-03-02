@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "524625745524",
+    "project_id": "latihan-flutter-minggu",
+    "storage_bucket": "latihan-flutter-minggu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524625745524:android:990f4eadf060f5b203e321",
+        "android_client_info": {
+          "package_name": "com.example.latihan_flutter_minggu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "524625745524-5mvjhgahfc6bdukf8prprb8r0pbjc0mm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIEtC6YzH5KEhxL_beTpLo3Fl92yo3V_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "524625745524-5mvjhgahfc6bdukf8prprb8r0pbjc0mm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524625745524:android:bab259ba5ca537fd03e321",
+        "android_client_info": {
+          "package_name": "com.latihanfluuter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "524625745524-5mvjhgahfc6bdukf8prprb8r0pbjc0mm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIEtC6YzH5KEhxL_beTpLo3Fl92yo3V_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "524625745524-5mvjhgahfc6bdukf8prprb8r0pbjc0mm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
