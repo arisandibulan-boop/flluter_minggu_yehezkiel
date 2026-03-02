@@ -21,24 +21,24 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Firebase Auth', // Judul aplikasi
-//       debugShowCheckedModeBanner: false,
-//       theme: ThemeData(
-//         colorScheme: ColorScheme.fromSeed(
-//           seedColor: const Color(0xFF0175C2),
-//           brightness: Brightness.light,
-//         ),
-//         useMaterial3: true,
-//         inputDecorationTheme: InputDecorationTheme(
-//           border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)), 
-//           filled: true,
-//           fillColor: Colors.grey.shade50,
-//         ),
-//       ),
-//       // Gunakan StreamBuilder untuk memantau status autentikasi secara real-time
-//       home: StreamBuilder<User?>(
-//         stream: FirebaseAuth.instance.authStateChanges(),
-//         builder: (context, snapshot) {
+      title: 'Flutter Firebase Auth', // Tambah Judul aplikasi
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF0175C2),
+          brightness: Brightness.light,
+        ),
+        useMaterial3: true,
+        inputDecorationTheme: InputDecorationTheme(
+          border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)), 
+          filled: true,
+          fillColor: Colors.grey.shade50,
+        ),
+      ),
+      // Gunakan StreamBuilder untuk memantau status autentikasi secara real-time
+      home: StreamBuilder<User?>(
+        stream: FirebaseAuth.instance.authStateChanges(),
+        builder: (context, snapshot) {
 //           // Tampilkan loading indicator saat menunggu status autentikasi
 //           if (snapshot.connectionState == ConnectionState.waiting) {
 //             return const Scaffold(
