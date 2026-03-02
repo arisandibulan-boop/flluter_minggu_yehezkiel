@@ -22,10 +22,10 @@ class AuthService {
       );
       return credential;
     } on FirebaseAuthException catch (e) {
-//       // Tangani error dengan mengubahnya menjadi pesan yang lebih user-friendly
-//       throw _handleAuthException(e);
-//     }
-//   }
+      // Tangani error dengan mengubahnya menjadi pesan yang lebih user-friendly
+      throw _handleAuthException(e);
+    }
+  }
 
 //   // login dengan email dan password
 //   Future<UserCredential?> login({
