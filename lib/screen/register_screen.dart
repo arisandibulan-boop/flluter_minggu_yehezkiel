@@ -38,12 +38,12 @@ class _RegisterScreenState extends State<RegisterScreen> {
       () => _isLoading = true,
     ); // Set loading state menjadi true untuk menampilkan indikator loading pada tombol
 
-//     try {
-//       // Coba melakukan registrasi dengan memanggil metode register dari AuthService
-//       await _authService.register(
-//         email: _emailController.text,
-//         password: _passwordController.text,
-//       );
+    try {
+      // Coba melakukan registrasi dengan memanggil metode register dari AuthService
+      await _authService.register(
+        email: _emailController.text,
+        password: _passwordController.text,
+      );
 //       if (mounted) {
 //         ScaffoldMessenger.of(context).showSnackBar(
 //           const SnackBar(
