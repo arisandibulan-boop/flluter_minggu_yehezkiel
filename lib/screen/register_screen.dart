@@ -167,15 +167,15 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     ),
                     const SizedBox(height: 24),
 
-//                     // Tombol register dengan state loading yang menampilkan CircularProgressIndicator saat proses registrasi sedang berlangsung
-//                     FilledButton(
-//                       onPressed: _isLoading ? null : _handleRegister,
-//                       style: FilledButton.styleFrom(
-//                         padding: const EdgeInsets.symmetric(vertical: 16),
-//                         shape: RoundedRectangleBorder(
-//                           borderRadius: BorderRadius.circular(12),
-//                         ),
-//                       ),
+                    // Tombol register dengan state loading yang menampilkan CircularProgressIndicator saat proses registrasi sedang berlangsung
+                    FilledButton(
+                      onPressed: _isLoading ? null : _handleRegister,
+                      style: FilledButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(vertical: 16),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                      ),
 //                       child:
 //                           _isLoading // Tampilkan indikator loading saat proses registrasi sedang berlangsung, jika tidak tampilkan teks "Daftar Sekarang"
 //                           ? const SizedBox(
