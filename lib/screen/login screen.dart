@@ -92,8 +92,8 @@ class _LoginScreenState extends State<LoginScreen> {
                       ),
                     ],
                   ),
-//                   child: Image.asset(
-//                     // Pastikan path ini sesuai dengan yang ada di pubspec.yaml
+                  child: Image.asset(
+                    // Pastikan path ini sesuai dengan yang ada di pubspec.yaml
 //                     'assets/images/foto3.jpg', // Ganti dengan path gambar yang sesuai
 //                     fit: BoxFit.cover,
 //                   ),
