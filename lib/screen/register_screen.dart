@@ -32,8 +32,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
   Future<void> _handleRegister() async {
     // Fungsi untuk menangani proses registrasi ketika tombol register ditekan
     if (!_formKey.currentState!.validate()) {
-//       return; // Validasi form, jika tidak valid maka keluar dari fungsi
-//     }
+      return; // Validasi form, jika tidak valid maka keluar dari fungsi
+    }
 //     setState(
 //       () => _isLoading = true,
 //     ); // Set loading state menjadi true untuk menampilkan indikator loading pada tombol
