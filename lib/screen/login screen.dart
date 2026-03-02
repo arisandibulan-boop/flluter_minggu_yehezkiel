@@ -185,16 +185,16 @@ class _LoginScreenState extends State<LoginScreen> {
                                 // Tambah validasi password minimal 6 karakter
                                 return 'Password minimal 6 karakter';
                               }
-                              return null; // Validasi berhasil
+                              return null; 
                             },
                           ),
                           const SizedBox(height: 8),
 
-//                           // lupa password link
-//                           Align(
-//                             alignment: Alignment.centerRight,
-//                             child: TextButton(
-//                               onPressed: () {
+                          // Tambah link lupa password yang bisa diimplementasikan dengan showDialog untuk memasukkan email dan memanggil _authService.resetPassword(email)
+                          Align(
+                            alignment: Alignment.centerRight,
+                            child: TextButton(
+                              onPressed: () {
 //                                 // Implementasi lupa password bisa menggunakan showDialog untuk memasukkan email dan memanggil _authService.resetPassword(email)
 //                               },
 //                               child: const Text('Lupa Password?'),
