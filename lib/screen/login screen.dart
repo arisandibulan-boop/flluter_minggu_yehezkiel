@@ -6,9 +6,9 @@ class LoginScreen extends StatefulWidget {
   // LoginScreen sebagai StatefulWidget karena ada form dan state loading
   const LoginScreen({super.key});
 
-//   @override
-//   State<LoginScreen> createState() => _LoginScreenState();
-// }
+  @override
+  State<LoginScreen> createState() => _LoginScreenState(); // Membuat state untuk LoginScreen
+}
 
 // class _LoginScreenState extends State<LoginScreen> {
 //   // GlobalKey untuk validasi form
