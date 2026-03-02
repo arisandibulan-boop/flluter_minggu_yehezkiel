@@ -7,8 +7,8 @@ class AuthService {
   // Getter untuk mendapatkan user yang sedang login (jika ada)
   User? get currentUser => _auth.currentUser;
 
-//   // Stream untuk memantau perubahan status autentikasi secara real-time
-//   Stream<User?> get authStateChanges => _auth.authStateChanges();
+  // Stream untuk memantau perubahan status autentikasi secara real-time
+  Stream<User?> get authStateChanges => _auth.authStateChanges();
 
 //   // register dengan email dan password
 //   Future<UserCredential?> register({
