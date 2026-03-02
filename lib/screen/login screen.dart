@@ -171,13 +171,13 @@ class _LoginScreenState extends State<LoginScreen> {
                                       : Icons.visibility_outlined,
                                 ),
                                 onPressed: () => setState(
-//                                   // Toggle visibility password
-//                                   () => _obscurePassword = !_obscurePassword,
-//                                 ),
-//                               ),
-//                             ),
-//                             validator: (value) {
-//                               if (value == null || value.isEmpty) {
+                                  // Tambah toggle untuk show/hide password
+                                  () => _obscurePassword = !_obscurePassword,
+                                ),
+                              ),
+                            ),
+                            validator: (value) {
+                              if (value == null || value.isEmpty) {
 //                                 // Validasi password tidak boleh kosong
 //                                 return 'Password tidak boleh kosong';
 //                               }
