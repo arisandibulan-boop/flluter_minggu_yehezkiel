@@ -182,13 +182,13 @@ class _LoginScreenState extends State<LoginScreen> {
                                 return 'Password tidak boleh kosong';
                               }
                               if (value.length < 6) {
-//                                 // Validasi password minimal 6 karakter
-//                                 return 'Password minimal 6 karakter';
-//                               }
-//                               return null; // Validasi berhasil
-//                             },
-//                           ),
-//                           const SizedBox(height: 8),
+                                // Tambah validasi password minimal 6 karakter
+                                return 'Password minimal 6 karakter';
+                              }
+                              return null; // Validasi berhasil
+                            },
+                          ),
+                          const SizedBox(height: 8),
 
 //                           // lupa password link
 //                           Align(
