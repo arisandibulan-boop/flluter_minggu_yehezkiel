@@ -60,14 +60,14 @@ class _RegisterScreenState extends State<RegisterScreen> {
     } catch (e) {
       // Tangani error yang mungkin terjadi selama proses registrasi, seperti email sudah digunakan atau format email tidak valid
       if (mounted) {
-//         // Pastikan widget masih terpasang sebelum menampilkan SnackBar
-//         ScaffoldMessenger.of(context).showSnackBar(
-//           SnackBar(
-//             content: Text(e.toString()),
-//             backgroundColor: Colors.red.shade700,
-//           ),
-//         );
-//       }
+        // Pastikan widget masih terpasang sebelum menampilkan SnackBar
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(e.toString()),
+            backgroundColor: Colors.red.shade700,
+          ),
+        );
+      }
 //     } finally {
 //       // Set loading state menjadi false setelah proses selesai, baik berhasil maupun gagal
 //       if (mounted) {
