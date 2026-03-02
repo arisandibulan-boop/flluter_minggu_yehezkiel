@@ -12,16 +12,16 @@ Future<void> main() async {
   // Inisialisasi Firebase dengan opsi yang sesuai untuk platform saat ini
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
-//   runApp(const MyApp());
-// }
+  runApp(const MyApp());
+}
 
-// class MyApp extends StatelessWidget {
-//   const MyApp({super.key});
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
-//   @override
-//   Widget build(BuildContext context) {
-//     return MaterialApp(
-//       title: 'Flutter Firebase Auth', // Judul aplikasi
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter Firebase Auth', // Judul aplikasi
 //       debugShowCheckedModeBanner: false,
 //       theme: ThemeData(
 //         colorScheme: ColorScheme.fromSeed(
