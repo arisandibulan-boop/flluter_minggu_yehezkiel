@@ -34,9 +34,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
     if (!_formKey.currentState!.validate()) {
       return; // Validasi form, jika tidak valid maka keluar dari fungsi
     }
-//     setState(
-//       () => _isLoading = true,
-//     ); // Set loading state menjadi true untuk menampilkan indikator loading pada tombol
+    setState(
+      () => _isLoading = true,
+    ); // Set loading state menjadi true untuk menampilkan indikator loading pada tombol
 
 //     try {
 //       // Coba melakukan registrasi dengan memanggil metode register dari AuthService
