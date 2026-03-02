@@ -57,9 +57,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
           context,
         ); // Kembali ke layar login setelah registrasi berhasil, navigasi otomatis oleh StreamBuilder di main.dart
       }
-//     } catch (e) {
-//       // Tangani error yang mungkin terjadi selama proses registrasi, seperti email sudah digunakan atau format email tidak valid
-//       if (mounted) {
+    } catch (e) {
+      // Tangani error yang mungkin terjadi selama proses registrasi, seperti email sudah digunakan atau format email tidak valid
+      if (mounted) {
 //         // Pastikan widget masih terpasang sebelum menampilkan SnackBar
 //         ScaffoldMessenger.of(context).showSnackBar(
 //           SnackBar(
