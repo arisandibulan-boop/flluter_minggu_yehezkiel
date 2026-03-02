@@ -45,11 +45,11 @@ class MyApp extends StatelessWidget {
               body: Center(child: CircularProgressIndicator()),
             );
           }
-//           // Jika sudah login → tampilkan halaman Dashboard
+          // Jika sudah login → tampilkan halaman Dashboard
 
-//           if (snapshot.hasData) {
-//             return const DashboardScreen();
-//           }
+          if (snapshot.hasData) {
+            return const DashboardScreen();
+          }
 //           // Jika belum login → tampilkan halaman Login
 
 //           return const LoginScreen();
