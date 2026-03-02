@@ -9,8 +9,8 @@ Future<void> main() async {
   // Pastikan Flutter binding sudah diinisialisasi sebelum menggunakan Firebase
   WidgetsFlutterBinding.ensureInitialized();
 
-//   // Inisialisasi Firebase dengan opsi yang sesuai untuk platform saat ini
-//   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  // Inisialisasi Firebase dengan opsi yang sesuai untuk platform saat ini
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
 //   runApp(const MyApp());
 // }
