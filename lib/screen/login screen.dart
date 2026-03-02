@@ -140,10 +140,10 @@ class _LoginScreenState extends State<LoginScreen> {
                               hintText: 'contoh@email.com',
                               prefixIcon: Icon(Icons.email_outlined),
                             ),
-//                             validator: (value) {
-//                               if (value == null || value.isEmpty) {
-//                                 return 'Email tidak boleh kosong';
-//                               }
+                            validator: (value) {
+                              if (value == null || value.isEmpty) { // Validasi email tidak boleh kosong
+                                return 'Email tidak boleh kosong';
+                              }
 //                               if (!RegExp(
 //                                 r'^[\w-]+@[\w-]+\.[\w-]+$', // Regex sederhana untuk validasi email
 //                               ).hasMatch(value)) {
