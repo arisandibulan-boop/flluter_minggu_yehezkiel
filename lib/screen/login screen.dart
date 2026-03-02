@@ -154,23 +154,23 @@ class _LoginScreenState extends State<LoginScreen> {
                           ),
                           const SizedBox(height: 16),
 
-//                           // password field dengan toggle visibility
-//                           TextFormField(
-//                             controller: _passwordController,
-//                             obscureText: _obscurePassword,
-//                             textInputAction: TextInputAction.done,
-//                             onFieldSubmitted: (_) => _handleLogin(),
-//                             decoration: InputDecoration(
-//                               labelText: 'Password',
-//                               hintText: 'Masukkan password',
-//                               prefixIcon: const Icon(Icons.lock_outline),
-//                               suffixIcon: IconButton(
-//                                 icon: Icon(
-//                                   _obscurePassword
-//                                       ? Icons.visibility_off_outlined
-//                                       : Icons.visibility_outlined,
-//                                 ),
-//                                 onPressed: () => setState(
+                          // Tambah password field dengan fitur show/hide password
+                          TextFormField(
+                            controller: _passwordController,
+                            obscureText: _obscurePassword,
+                            textInputAction: TextInputAction.done,
+                            onFieldSubmitted: (_) => _handleLogin(),
+                            decoration: InputDecoration(
+                              labelText: 'Password',
+                              hintText: 'Masukkan password',
+                              prefixIcon: const Icon(Icons.lock_outline),
+                              suffixIcon: IconButton(
+                                icon: Icon(
+                                  _obscurePassword
+                                      ? Icons.visibility_off_outlined
+                                      : Icons.visibility_outlined,
+                                ),
+                                onPressed: () => setState(
 //                                   // Toggle visibility password
 //                                   () => _obscurePassword = !_obscurePassword,
 //                                 ),
