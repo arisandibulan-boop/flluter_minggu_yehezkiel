@@ -39,12 +39,12 @@ class MyApp extends StatelessWidget {
       home: StreamBuilder<User?>(
         stream: FirebaseAuth.instance.authStateChanges(),
         builder: (context, snapshot) {
-//           // Tampilkan loading indicator saat menunggu status autentikasi
-//           if (snapshot.connectionState == ConnectionState.waiting) {
-//             return const Scaffold(
-//               body: Center(child: CircularProgressIndicator()),
-//             );
-//           }
+          // Tampilkan loading indicator saat menunggu status autentikasi
+          if (snapshot.connectionState == ConnectionState.waiting) {
+            return const Scaffold(
+              body: Center(child: CircularProgressIndicator()),
+            );
+          }
 //           // Jika sudah login → tampilkan halaman Dashboard
 
 //           if (snapshot.hasData) {
