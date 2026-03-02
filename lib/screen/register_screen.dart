@@ -86,34 +86,34 @@ class _RegisterScreenState extends State<RegisterScreen> {
         title: const Text(
           'Buat Akun Baru',
         ), // Judul app bar untuk layar registrasi
-//         backgroundColor: Colors.transparent,
-//         elevation: 0,
-//       ),
-//       body: SafeArea(
-//         child: SingleChildScrollView(
-//           padding: const EdgeInsets.all(24),
-//           child: Card(
-//             elevation: 0,
-//             color: Colors.white,
-//             shape: RoundedRectangleBorder(
-//               borderRadius: BorderRadius.circular(20),
-//               side: BorderSide(color: Colors.grey.shade200),
-//             ),
-//             child: Padding(
-//               padding: const EdgeInsets.all(24),
-//               child: Form(
-//                 key: _formKey,
-//                 child: Column(
-//                   crossAxisAlignment: CrossAxisAlignment.stretch,
-//                   children: [
-//                     // Email Field dengan validasi tidak boleh kosong dan format email yang benar
-//                     TextFormField(
-//                       controller: _emailController,
-//                       keyboardType: TextInputType.emailAddress,
-//                       decoration: const InputDecoration(
-//                         labelText: 'Email',
-//                         prefixIcon: Icon(Icons.email_outlined),
-//                       ),
+        backgroundColor: Colors.transparent,
+        elevation: 0,
+      ),
+      body: SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(24),
+          child: Card(
+            elevation: 0,
+            color: Colors.white,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+              side: BorderSide(color: Colors.grey.shade200),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(24),
+              child: Form(
+                key: _formKey,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    // Email Field dengan validasi tidak boleh kosong dan format email yang benar
+                    TextFormField(
+                      controller: _emailController,
+                      keyboardType: TextInputType.emailAddress,
+                      decoration: const InputDecoration(
+                        labelText: 'Email',
+                        prefixIcon: Icon(Icons.email_outlined),
+                      ),
 //                       validator: (v) => (v == null || v.isEmpty)
 //                           ? 'Email wajib diisi'
 //                           : null, // Validasi email tidak boleh kosong
