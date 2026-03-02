@@ -44,12 +44,12 @@ class _RegisterScreenState extends State<RegisterScreen> {
         email: _emailController.text,
         password: _passwordController.text,
       );
-//       if (mounted) {
-//         ScaffoldMessenger.of(context).showSnackBar(
-//           const SnackBar(
-//             content: Text(
-//               'Registrasi berhasil! Selamat datang',
-//             ), // Pesan sukses ketika registrasi berhasil
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text(
+              'Registrasi berhasil! Selamat datang',
+            ), // Pesan sukses ketika registrasi berhasil
 //             backgroundColor: Colors.green,
 //           ),
 //         );
