@@ -48,14 +48,14 @@ class AuthService {
     await _auth.signOut();
   }
 
-//   // reset password dengan email
-//   Future<void> resetPassword(String email) async {
-//     try {
-//       await _auth.sendPasswordResetEmail(email: email.trim());
-//     } on FirebaseAuthException catch (e) {
-//       throw _handleAuthException(e);
-//     }
-//   }
+  // Tambah reset password dengan email
+  Future<void> resetPassword(String email) async {
+    try {
+      await _auth.sendPasswordResetEmail(email: email.trim());
+    } on FirebaseAuthException catch (e) {
+      throw _handleAuthException(e);
+    }
+  }
 
 //   // eror handling untuk FirebaseAuthException
 //   String _handleAuthException(FirebaseAuthException e) {
