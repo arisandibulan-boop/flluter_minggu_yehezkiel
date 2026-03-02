@@ -138,10 +138,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
                           ),
                         ),
                       ),
-//                       validator: (v) {
-//                         if (v == null || v.isEmpty) {
-//                           return 'Password wajib diisi'; // Validasi password tidak boleh kosong
-//                         }
+                      validator: (v) {
+                        if (v == null || v.isEmpty) {
+                          return 'Password wajib diisi'; // Validasi password tidak boleh kosong
+                        }
 //                         if (v.length < 6) {
 //                           return 'Minimal 6 karakter'; // Validasi password minimal 6 karakter
 //                         }
