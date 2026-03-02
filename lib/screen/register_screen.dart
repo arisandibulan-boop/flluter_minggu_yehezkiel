@@ -114,30 +114,30 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         labelText: 'Email',
                         prefixIcon: Icon(Icons.email_outlined),
                       ),
-//                       validator: (v) => (v == null || v.isEmpty)
-//                           ? 'Email wajib diisi'
-//                           : null, // Validasi email tidak boleh kosong
-//                     ),
-//                     const SizedBox(height: 16),
+                      validator: (v) => (v == null || v.isEmpty)
+                          ? 'Email wajib diisi'
+                          : null, 
+                    ),
+                    const SizedBox(height: 16),
 
-//                     // Password Field dengan fitur show/hide password
-//                     TextFormField(
-//                       controller: _passwordController,
-//                       obscureText: _obscurePassword,
-//                       decoration: InputDecoration(
-//                         labelText: 'Password',
-//                         prefixIcon: const Icon(Icons.lock_outline),
-//                         suffixIcon: IconButton(
-//                           icon: Icon(
-//                             _obscurePassword
-//                                 ? Icons.visibility_off_outlined
-//                                 : Icons.visibility_outlined,
-//                           ),
-//                           onPressed: () => setState(
-//                             () => _obscurePassword = !_obscurePassword,
-//                           ),
-//                         ),
-//                       ),
+                    // Password Field dengan fitur show/hide password
+                    TextFormField(
+                      controller: _passwordController,
+                      obscureText: _obscurePassword,
+                      decoration: InputDecoration(
+                        labelText: 'Password',
+                        prefixIcon: const Icon(Icons.lock_outline),
+                        suffixIcon: IconButton(
+                          icon: Icon(
+                            _obscurePassword
+                                ? Icons.visibility_off_outlined
+                                : Icons.visibility_outlined,
+                          ),
+                          onPressed: () => setState(
+                            () => _obscurePassword = !_obscurePassword,
+                          ),
+                        ),
+                      ),
 //                       validator: (v) {
 //                         if (v == null || v.isEmpty) {
 //                           return 'Password wajib diisi'; // Validasi password tidak boleh kosong
