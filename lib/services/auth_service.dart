@@ -10,18 +10,18 @@ class AuthService {
   // Stream untuk memantau perubahan status autentikasi secara real-time
   Stream<User?> get authStateChanges => _auth.authStateChanges();
 
-//   // register dengan email dan password
-//   Future<UserCredential?> register({
-//     required String email,
-//     required String password,
-//   }) async {
-//     try {
-//       final credential = await _auth.createUserWithEmailAndPassword(
-//         email: email.trim(),
-//         password: password,
-//       );
-//       return credential;
-//     } on FirebaseAuthException catch (e) {
+  // register dengan email dan password
+  Future<UserCredential?> register({
+    required String email,
+    required String password,
+  }) async {
+    try {
+      final credential = await _auth.createUserWithEmailAndPassword(
+        email: email.trim(),
+        password: password,
+      );
+      return credential;
+    } on FirebaseAuthException catch (e) {
 //       // Tangani error dengan mengubahnya menjadi pesan yang lebih user-friendly
 //       throw _handleAuthException(e);
 //     }
