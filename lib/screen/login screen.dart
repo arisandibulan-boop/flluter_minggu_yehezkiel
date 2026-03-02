@@ -94,12 +94,12 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   child: Image.asset(
                     // Pastikan path ini sesuai dengan yang ada di pubspec.yaml
-//                     'assets/images/foto3.jpg', // Ganti dengan path gambar yang sesuai
-//                     fit: BoxFit.cover,
-//                   ),
-//                 ),
-//                 const SizedBox(height: 24),
-//                 Text(
+                    'assets/images/foto3.jpg', // tambah gambar di assets/images/foto3.jpg dan daftarkan di pubspec.yaml
+                    fit: BoxFit.cover,
+                  ),
+                ),
+                const SizedBox(height: 24),
+                Text(
 //                   'Selamat Datang!', // Judul utama
 //                   style: theme.textTheme.headlineMedium?.copyWith(
 //                     fontWeight: FontWeight.bold,
