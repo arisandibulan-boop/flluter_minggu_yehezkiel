@@ -33,8 +33,8 @@ class _LoginScreenState extends State<LoginScreen> {
     super.dispose();
   }
 
-//   // Fungsi untuk menangani proses login
-//   Future<void> _handleLogin() async {
+  // Fungsi untuk menangani proses login
+  Future<void> _handleLogin() async {
 //     // Validasi form sebelum melanjutkan
 //     if (!_formKey.currentState!.validate()) return;
 
