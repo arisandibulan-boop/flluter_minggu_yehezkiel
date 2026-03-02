@@ -240,9 +240,9 @@ class _LoginScreenState extends State<LoginScreen> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
-//                       'Belum punya akun? ',
-//                       style: TextStyle(color: Colors.grey.shade600),
-//                     ),
+                      'Belum punya akun? ', // Tambah teks untuk pengguna yang belum punya akun
+                      style: TextStyle(color: Colors.grey.shade600),
+                    ),
 //                     TextButton(
 //                       onPressed: () => Navigator.push(
 //                         context,
