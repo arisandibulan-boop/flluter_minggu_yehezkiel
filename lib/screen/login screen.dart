@@ -1,12 +1,10 @@
-// // ignore_for_file: deprecated_member_use
+import 'package:flutter/material.dart'; 
+import '../services/auth_service.dart'; 
+import 'register_screen.dart';
 
-// import 'package:flutter/material.dart'; // Import Flutter Material package
-// import '../services/auth_service.dart'; // Import AuthService untuk autentikasi
-// import 'register_screen.dart';
-
-// class LoginScreen extends StatefulWidget {
-//   // LoginScreen sebagai StatefulWidget karena ada form dan state loading
-//   const LoginScreen({super.key});
+class LoginScreen extends StatefulWidget {
+  // LoginScreen sebagai StatefulWidget karena ada form dan state loading
+  const LoginScreen({super.key});
 
 //   @override
 //   State<LoginScreen> createState() => _LoginScreenState();
