@@ -27,21 +27,21 @@ class AuthService {
     }
   }
 
-//   // login dengan email dan password
-//   Future<UserCredential?> login({
-//     required String email,
-//     required String password,
-//   }) async {
-//     try {
-//       final credential = await _auth.signInWithEmailAndPassword(
-//         email: email.trim(),
-//         password: password,
-//       );
-//       return credential;
-//     } on FirebaseAuthException catch (e) {
-//       throw _handleAuthException(e);
-//     }
-//   }
+  // Tambah login dengan email dan password
+  Future<UserCredential?> login({
+    required String email,
+    required String password,
+  }) async {
+    try {
+      final credential = await _auth.signInWithEmailAndPassword(
+        email: email.trim(),
+        password: password,
+      );
+      return credential;
+    } on FirebaseAuthException catch (e) {
+      throw _handleAuthException(e);
+    }
+  }
 
 //   // logout user
 //   Future<void> logout() async {
