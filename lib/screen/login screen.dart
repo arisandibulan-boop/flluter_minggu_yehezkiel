@@ -108,12 +108,12 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
                 const SizedBox(height: 8),
                 Text(
-//                   'Login untuk melanjutkan', // Tambah Sub judul
-//                   style: theme.textTheme.bodyMedium?.copyWith(
-//                     color: Colors.grey.shade600,
-//                   ),
-//                 ),
-//                 const SizedBox(height: 40),
+                  'Login untuk melanjutkan', // Tambah Sub judul
+                  style: theme.textTheme.bodyMedium?.copyWith(
+                    color: Colors.grey.shade600,
+                  ),
+                ),
+                const SizedBox(height: 40),
 
 //                 // card form login
 //                 Card(
