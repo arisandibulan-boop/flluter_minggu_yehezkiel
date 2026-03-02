@@ -10,9 +10,9 @@ class LoginScreen extends StatefulWidget {
   State<LoginScreen> createState() => _LoginScreenState(); // Membuat state untuk LoginScreen
 }
 
-// class _LoginScreenState extends State<LoginScreen> {
-//   // GlobalKey untuk validasi form
-//   final _formKey = GlobalKey<FormState>();
+class _LoginScreenState extends State<LoginScreen> {
+  // GlobalKey untuk validasi form
+  final _formKey = GlobalKey<FormState>();
 
 //   // TextEditingController untuk mengelola input email dan password
 //   final _emailController = TextEditingController();
