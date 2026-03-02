@@ -14,9 +14,9 @@ class _LoginScreenState extends State<LoginScreen> {
   // GlobalKey untuk validasi form
   final _formKey = GlobalKey<FormState>();
 
-//   // TextEditingController untuk mengelola input email dan password
-//   final _emailController = TextEditingController();
-//   final _passwordController = TextEditingController();
+  // TextEditingController untuk mengelola input email dan password
+  final _emailController = TextEditingController();
+  final _passwordController = TextEditingController();
 
 //   // State untuk loading dan toggle visibility password
 //   bool _isLoading = false;
