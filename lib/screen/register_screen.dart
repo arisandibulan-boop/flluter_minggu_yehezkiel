@@ -18,20 +18,20 @@ class _RegisterScreenState extends State<RegisterScreen> {
   bool _isLoading = false;
   bool _obscurePassword = true;
 
-//   final _authService =
-//       AuthService(); // Instance dari AuthService untuk melakukan operasi autentikasi seperti register
+  final _authService =
+      AuthService(); 
 
-//   @override
-//   void dispose() {
-//     _emailController.dispose();
-//     _passwordController.dispose();
-//     _confirmController.dispose();
-//     super.dispose();
-//   }
+  @override
+  void dispose() {
+    _emailController.dispose();
+    _passwordController.dispose();
+    _confirmController.dispose();
+    super.dispose();
+  }
 
-//   Future<void> _handleRegister() async {
-//     // Fungsi untuk menangani proses registrasi ketika tombol register ditekan
-//     if (!_formKey.currentState!.validate()) {
+  Future<void> _handleRegister() async {
+    // Fungsi untuk menangani proses registrasi ketika tombol register ditekan
+    if (!_formKey.currentState!.validate()) {
 //       return; // Validasi form, jika tidak valid maka keluar dari fungsi
 //     }
 //     setState(
