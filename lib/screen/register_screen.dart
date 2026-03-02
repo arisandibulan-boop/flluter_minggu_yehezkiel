@@ -150,22 +150,22 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     ),
                     const SizedBox(height: 16),
 
-//                     // Confirm Password Field untuk memastikan pengguna memasukkan password yang sama dengan field password
-//                     TextFormField(
-//                       controller: _confirmController,
-//                       obscureText: _obscurePassword,
-//                       decoration: const InputDecoration(
-//                         labelText: 'Konfirmasi Password',
-//                         prefixIcon: Icon(Icons.lock_outline),
-//                       ),
-//                       validator: (v) {
-//                         if (v != _passwordController.text) {
-//                           return 'Password tidak cocok';
-//                         }
-//                         return null;
-//                       },
-//                     ),
-//                     const SizedBox(height: 24),
+                    // Confirm Password Field untuk memastikan pengguna memasukkan password yang sama dengan field password
+                    TextFormField(
+                      controller: _confirmController,
+                      obscureText: _obscurePassword,
+                      decoration: const InputDecoration(
+                        labelText: 'Konfirmasi Password',
+                        prefixIcon: Icon(Icons.lock_outline),
+                      ),
+                      validator: (v) {
+                        if (v != _passwordController.text) {
+                          return 'Password tidak cocok';
+                        }
+                        return null;
+                      },
+                    ),
+                    const SizedBox(height: 24),
 
 //                     // Tombol register dengan state loading yang menampilkan CircularProgressIndicator saat proses registrasi sedang berlangsung
 //                     FilledButton(
