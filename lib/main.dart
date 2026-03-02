@@ -50,11 +50,11 @@ class MyApp extends StatelessWidget {
           if (snapshot.hasData) {
             return const DashboardScreen();
           }
-//           // Jika belum login → tampilkan halaman Login
+          // Jika belum login → tampilkan halaman Login
 
-//           return const LoginScreen();
-//         },
-//       ),
-//     );
-//   }
-// }
+          return const LoginScreen();
+        },
+      ),
+    );
+  }
+}
