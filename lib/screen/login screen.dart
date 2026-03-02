@@ -115,21 +115,21 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
                 const SizedBox(height: 40),
 
-//                 // card form login
-//                 Card(
-//                   elevation: 0,
-//                   color: Colors.white,
-//                   shape: RoundedRectangleBorder(
-//                     borderRadius: BorderRadius.circular(20),
-//                     side: BorderSide(color: Colors.grey.shade200),
-//                   ),
-//                   child: Padding(
-//                     padding: const EdgeInsets.all(24),
-//                     child: Form(
-//                       key: _formKey,
-//                       child: Column(
-//                         crossAxisAlignment: CrossAxisAlignment.stretch,
-//                         children: [
+                // Tambah card form login
+                Card(
+                  elevation: 0,
+                  color: Colors.white,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(20),
+                    side: BorderSide(color: Colors.grey.shade200),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(24),
+                    child: Form(
+                      key: _formKey,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
 //                           // email field
 //                           TextFormField(
 //                             controller: _emailController,
