@@ -5,9 +5,9 @@ class RegisterScreen extends StatefulWidget {
   // Layar untuk registrasi pengguna baru dengan email dan password
   const RegisterScreen({super.key}); 
 
-//   @override
-//   State<RegisterScreen> createState() => _RegisterScreenState(); // Membuat state untuk RegisterScreen
-// }
+  @override
+  State<RegisterScreen> createState() => _RegisterScreenState(); // Buat state untuk RegisterScreen yang akan menangani logika registrasi dan UI
+}
 
 // class _RegisterScreenState extends State<RegisterScreen> {
 //   // State untuk RegisterScreen yang akan menangani logika registrasi dan UI
