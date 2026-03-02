@@ -144,15 +144,15 @@ class _LoginScreenState extends State<LoginScreen> {
                               if (value == null || value.isEmpty) { // Validasi email tidak boleh kosong
                                 return 'Email tidak boleh kosong';
                               }
-//                               if (!RegExp(
-//                                 r'^[\w-]+@[\w-]+\.[\w-]+$', // Regex sederhana untuk validasi email
-//                               ).hasMatch(value)) {
-//                                 return 'Format email tidak valid';
-//                               }
-//                               return null;
-//                             },
-//                           ),
-//                           const SizedBox(height: 16),
+                              if (!RegExp(
+                                r'^[\w-]+@[\w-]+\.[\w-]+$', // Tambah validasi format email menggunakan regular expression sederhana
+                              ).hasMatch(value)) {
+                                return 'Format email tidak valid';
+                              }
+                              return null;
+                            },
+                          ),
+                          const SizedBox(height: 16),
 
 //                           // password field dengan toggle visibility
 //                           TextFormField(
