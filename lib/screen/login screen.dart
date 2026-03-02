@@ -18,9 +18,9 @@ class _LoginScreenState extends State<LoginScreen> {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
 
-//   // State untuk loading dan toggle visibility password
-//   bool _isLoading = false;
-//   bool _obscurePassword = true;
+  // State untuk loading dan toggle visibility password
+  bool _isLoading = false;
+  bool _obscurePassword = true;
 
 //   final _authService =
 //       AuthService(); // Instance AuthService untuk memanggil metode autentikasi
