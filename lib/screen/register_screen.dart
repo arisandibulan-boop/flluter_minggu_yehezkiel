@@ -9,15 +9,14 @@ class RegisterScreen extends StatefulWidget {
   State<RegisterScreen> createState() => _RegisterScreenState(); // Buat state untuk RegisterScreen yang akan menangani logika registrasi dan UI
 }
 
-// class _RegisterScreenState extends State<RegisterScreen> {
-//   // State untuk RegisterScreen yang akan menangani logika registrasi dan UI
-//   final _formKey =
-//       GlobalKey<FormState>(); // Key untuk form agar bisa melakukan validasi
-//   final _emailController = TextEditingController();
-//   final _passwordController = TextEditingController();
-//   final _confirmController = TextEditingController();
-//   bool _isLoading = false;
-//   bool _obscurePassword = true;
+class _RegisterScreenState extends State<RegisterScreen> {
+  final _formKey =
+      GlobalKey<FormState>(); // Key untuk form agar bisa melakukan validasi
+  final _emailController = TextEditingController();
+  final _passwordController = TextEditingController();
+  final _confirmController = TextEditingController();
+  bool _isLoading = false;
+  bool _obscurePassword = true;
 
 //   final _authService =
 //       AuthService(); // Instance dari AuthService untuk melakukan operasi autentikasi seperti register
