@@ -64,34 +64,34 @@ class _LoginScreenState extends State<LoginScreen> {
     }
   }
 
-//   @override
-//   Widget build(BuildContext context) {
-//     final theme = Theme.of(context);
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
 
-//     return Scaffold(
-//       backgroundColor: Colors.grey.shade100,
-//       body: SafeArea(
-//         child: Center(
-//           child: SingleChildScrollView(
-//             padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 32),
-//             child: Column(
-//               mainAxisAlignment: MainAxisAlignment.center,
-//               children: [
-//                 // image dan welcome text
-//                 Container(
-//                   width: 90,
-//                   height: 90,
-//                   decoration: BoxDecoration(
-//                     color: theme.colorScheme.primary,
-//                     borderRadius: BorderRadius.circular(20),
-//                     boxShadow: [
-//                       BoxShadow(
-//                         color: theme.colorScheme.primary.withOpacity(0.3),
-//                         blurRadius: 20,
-//                         offset: const Offset(0, 8),
-//                       ),
-//                     ],
-//                   ),
+    return Scaffold(
+      backgroundColor: Colors.grey.shade100,
+      body: SafeArea(
+        child: Center(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 32),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                // Tambah image dan welcome text
+                Container(
+                  width: 90,
+                  height: 90,
+                  decoration: BoxDecoration(
+                    color: theme.colorScheme.primary,
+                    borderRadius: BorderRadius.circular(20),
+                    boxShadow: [
+                      BoxShadow(
+                        color: theme.colorScheme.primary.withOpacity(0.3),
+                        blurRadius: 20,
+                        offset: const Offset(0, 8),
+                      ),
+                    ],
+                  ),
 //                   child: Image.asset(
 //                     // Pastikan path ini sesuai dengan yang ada di pubspec.yaml
 //                     'assets/images/foto3.jpg', // Ganti dengan path gambar yang sesuai
