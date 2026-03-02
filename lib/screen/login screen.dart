@@ -178,10 +178,10 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
                             validator: (value) {
                               if (value == null || value.isEmpty) {
-//                                 // Validasi password tidak boleh kosong
-//                                 return 'Password tidak boleh kosong';
-//                               }
-//                               if (value.length < 6) {
+                                // Tambah validasi password tidak boleh kosong
+                                return 'Password tidak boleh kosong';
+                              }
+                              if (value.length < 6) {
 //                                 // Validasi password minimal 6 karakter
 //                                 return 'Password minimal 6 karakter';
 //                               }
