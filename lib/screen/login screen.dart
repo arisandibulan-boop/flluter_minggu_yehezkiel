@@ -195,22 +195,21 @@ class _LoginScreenState extends State<LoginScreen> {
                             alignment: Alignment.centerRight,
                             child: TextButton(
                               onPressed: () {
-//                                 // Implementasi lupa password bisa menggunakan showDialog untuk memasukkan email dan memanggil _authService.resetPassword(email)
-//                               },
-//                               child: const Text('Lupa Password?'),
-//                             ),
-//                           ),
-//                           const SizedBox(height: 16),
+                              },
+                              child: const Text('Lupa Password?'),
+                            ),
+                          ),
+                          const SizedBox(height: 16),
 
-//                           // login button dengan loading state
-//                           FilledButton(
-//                             onPressed: _isLoading ? null : _handleLogin,
-//                             style: FilledButton.styleFrom(
-//                               padding: const EdgeInsets.symmetric(vertical: 16),
-//                               shape: RoundedRectangleBorder(
-//                                 borderRadius: BorderRadius.circular(12),
-//                               ),
-//                             ),
+                          // Tambah tombol login dengan loading state
+                          FilledButton(
+                            onPressed: _isLoading ? null : _handleLogin,
+                            style: FilledButton.styleFrom(
+                              padding: const EdgeInsets.symmetric(vertical: 16),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                            ),
 //                             child: _isLoading
 //                                 ? const SizedBox(
 //                                     width: 20,
