@@ -142,13 +142,13 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         if (v == null || v.isEmpty) {
                           return 'Password wajib diisi'; // Validasi password tidak boleh kosong
                         }
-//                         if (v.length < 6) {
-//                           return 'Minimal 6 karakter'; // Validasi password minimal 6 karakter
-//                         }
-//                         return null;
-//                       },
-//                     ),
-//                     const SizedBox(height: 16),
+                        if (v.length < 6) {
+                          return 'Minimal 6 karakter'; // Validasi password minimal 6 karakter
+                        }
+                        return null;
+                      },
+                    ),
+                    const SizedBox(height: 16),
 
 //                     // Confirm Password Field untuk memastikan pengguna memasukkan password yang sama dengan field password
 //                     TextFormField(
