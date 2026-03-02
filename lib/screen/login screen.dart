@@ -25,13 +25,13 @@ class _LoginScreenState extends State<LoginScreen> {
   final _authService =
       AuthService(); // Instance AuthService untuk memanggil metode autentikasi
 
-//   @override
-//   void dispose() {
-//     // Dispose controller saat widget dihapus untuk mencegah memory leak
-//     _emailController.dispose();
-//     _passwordController.dispose();
-//     super.dispose();
-//   }
+  @override
+  void dispose() {
+    // Dispose controller saat widget dihapus untuk mencegah memory leak
+    _emailController.dispose();
+    _passwordController.dispose();
+    super.dispose();
+  }
 
 //   // Fungsi untuk menangani proses login
 //   Future<void> _handleLogin() async {
