@@ -1,4 +1,4 @@
-// import 'package:firebase_auth/firebase_auth.dart'; // Import Firebase Auth untuk autentikasi
+import 'package:firebase_auth/firebase_auth.dart'; // Import Firebase Auth untuk autentikasi
 
 // class AuthService {
 //   // Instance FirebaseAuth untuk mengakses metode autentikasi
