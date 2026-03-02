@@ -57,27 +57,27 @@ class AuthService {
     }
   }
 
-//   // eror handling untuk FirebaseAuthException
-//   String _handleAuthException(FirebaseAuthException e) {
-//     switch (e.code) {
-//       case 'user-not-found':
-//         return 'Email tidak terdaftar. Silakan register terlebih dahulu.';
-//       case 'wrong-password':
-//         return 'Password salah. Coba lagi.';
-//       case 'email-already-in-use':
-//         return 'Email sudah terdaftar. Silakan login.';
-//       case 'weak-password':
-//         return 'Password terlalu lemah. Minimal 6 karakter.';
-//       case 'invalid-email':
-//         return 'Format email tidak valid.';
-//       case 'too-many-requests':
-//         return 'Terlalu banyak percobaan. Coba beberapa saat lagi.';
-//       case 'network-request-failed':
-//         return 'Tidak ada koneksi internet.';
-//       case 'user-disabled':
-//         return 'Akun ini telah dinonaktifkan.';
-//       default:
-//         return 'Terjadi kesalahan: ${e.message}';
-//     }
-//   }
-// }
+  // Fungsi untuk mengubah FirebaseAuthException menjadi pesan error yang lebih mudah dipahami oleh pengguna
+  String _handleAuthException(FirebaseAuthException e) {
+    switch (e.code) {
+      case 'user-not-found':
+        return 'Email tidak terdaftar. Silakan register terlebih dahulu.';
+      case 'wrong-password':
+        return 'Password salah. Coba lagi.';
+      case 'email-already-in-use':
+        return 'Email sudah terdaftar. Silakan login.';
+      case 'weak-password':
+        return 'Password terlalu lemah. Minimal 6 karakter.';
+      case 'invalid-email':
+        return 'Format email tidak valid.';
+      case 'too-many-requests':
+        return 'Terlalu banyak percobaan. Coba beberapa saat lagi.';
+      case 'network-request-failed':
+        return 'Tidak ada koneksi internet.';
+      case 'user-disabled':
+        return 'Akun ini telah dinonaktifkan.';
+      default:
+        return 'Terjadi kesalahan: ${e.message}';
+    }
+  }
+}
