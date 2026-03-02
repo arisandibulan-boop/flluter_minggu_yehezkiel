@@ -1,5 +1,5 @@
-// import 'package:flutter/material.dart'; // Import Flutter Material package
-// import 'package:firebase_core/firebase_core.dart'; // Import Firebase Core untuk inisialisasi Firebase
+import 'package:flutter/material.dart'; // Import Flutter Material package
+import 'package:firebase_core/firebase_core.dart'; // Import Firebase Core untuk inisialisasi Firebase
 // import 'package:firebase_auth/firebase_auth.dart'; // Import Firebase Auth untuk autentikasi
 // import 'firebase_options.dart'; // Import konfigurasi Firebase yang dihasilkan oleh FlutterFire CLI
 // import 'screen/dashboard.dart'; // Import layar dashboard setelah login
