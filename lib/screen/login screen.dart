@@ -244,24 +244,24 @@ class _LoginScreenState extends State<LoginScreen> {
                       style: TextStyle(color: Colors.grey.shade600),
                     ),
                     TextButton(
-                      onPressed: () => Navigator.push( // Tambah navigasi ke halaman RegisterScreen saat tombol "Daftar Sekarang" ditekan
+                      onPressed: () => Navigator.push( // Tambah navigasi ke halaman RegisterScreen saat tombol Daftar Sekarang ditekan
                         context,
                         MaterialPageRoute(
                           builder: (_) => const RegisterScreen(),
                         ),
                       ),
-//                       child: const Text(
-//                         'Daftar Sekarang',
-//                         style: TextStyle(fontWeight: FontWeight.bold),
-//                       ),
-//                     ),
-//                   ],
-//                 ),
-//               ],
-//             ),
-//           ),
-//         ),
-//       ),
-//     );
-//   }
-// }
+                      child: const Text(
+                        'Daftar Sekarang',
+                        style: TextStyle(fontWeight: FontWeight.bold),
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

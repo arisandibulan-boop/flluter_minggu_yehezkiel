@@ -1,9 +1,9 @@
-// import 'package:flutter/material.dart';
-// import '../services/auth_service.dart'; // Import layanan autentikasi untuk melakukan registrasi
+import 'package:flutter/material.dart';
+import '../services/auth_service.dart'; 
 
-// class RegisterScreen extends StatefulWidget {
-//   // Layar untuk registrasi akun baru
-//   const RegisterScreen({super.key}); // Konstruktor dengan key opsional
+class RegisterScreen extends StatefulWidget {
+  // Layar untuk registrasi pengguna baru dengan email dan password
+  const RegisterScreen({super.key}); 
 
 //   @override
 //   State<RegisterScreen> createState() => _RegisterScreenState(); // Membuat state untuk RegisterScreen
