@@ -100,15 +100,15 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
                 const SizedBox(height: 24),
                 Text(
-//                   'Selamat Datang!', // Judul utama
-//                   style: theme.textTheme.headlineMedium?.copyWith(
-//                     fontWeight: FontWeight.bold,
-//                     color: const Color(0xFF1A1A2E),
-//                   ),
-//                 ),
-//                 const SizedBox(height: 8),
-//                 Text(
-//                   'Login untuk melanjutkan', // Subjudul
+                  'Selamat Datang!', // Tambah Judul utama
+                  style: theme.textTheme.headlineMedium?.copyWith(
+                    fontWeight: FontWeight.bold,
+                    color: const Color(0xFF1A1A2E),
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+//                   'Login untuk melanjutkan', // Tambah Sub judul
 //                   style: theme.textTheme.bodyMedium?.copyWith(
 //                     color: Colors.grey.shade600,
 //                   ),
