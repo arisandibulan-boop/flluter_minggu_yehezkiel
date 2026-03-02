@@ -68,10 +68,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
           ),
         );
       }
-//     } finally {
-//       // Set loading state menjadi false setelah proses selesai, baik berhasil maupun gagal
-//       if (mounted) {
-//         setState(
+    } finally {
+      // Set loading state menjadi false setelah proses selesai, baik berhasil maupun gagal
+      if (mounted) {
+        setState(
 //           () => _isLoading = false,
 //         ); // Pastikan widget masih terpasang sebelum memanggil setState untuk menghindari error jika widget sudah tidak ada (misalnya sudah navigasi keluar)
 //       }
