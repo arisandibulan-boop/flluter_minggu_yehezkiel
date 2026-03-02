@@ -33,7 +33,7 @@ class AuthService {
     required String password,
   }) async {
     try {
-      final credential = await _auth.signInWithEmailAndPassword(
+      final credential = await _auth.signInWithEmailAndPassword( 
         email: email.trim(),
         password: password,
       );
@@ -43,10 +43,10 @@ class AuthService {
     }
   }
 
-//   // logout user
-//   Future<void> logout() async {
-//     await _auth.signOut();
-//   }
+  // Tambah logout user
+  Future<void> logout() async {
+    await _auth.signOut();
+  }
 
 //   // reset password dengan email
 //   Future<void> resetPassword(String email) async {
