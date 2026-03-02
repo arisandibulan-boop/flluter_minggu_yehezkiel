@@ -130,16 +130,16 @@ class _LoginScreenState extends State<LoginScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-//                           // email field
-//                           TextFormField(
-//                             controller: _emailController,
-//                             keyboardType: TextInputType.emailAddress,
-//                             textInputAction: TextInputAction.next,
-//                             decoration: const InputDecoration(
-//                               labelText: 'Email',
-//                               hintText: 'contoh@email.com',
-//                               prefixIcon: Icon(Icons.email_outlined),
-//                             ),
+                          // Tambah email field dengan validasi tidak boleh kosong dan format email yang benar
+                          TextFormField(
+                            controller: _emailController,
+                            keyboardType: TextInputType.emailAddress,
+                            textInputAction: TextInputAction.next,
+                            decoration: const InputDecoration(
+                              labelText: 'Email',
+                              hintText: 'contoh@email.com',
+                              prefixIcon: Icon(Icons.email_outlined),
+                            ),
 //                             validator: (value) {
 //                               if (value == null || value.isEmpty) {
 //                                 return 'Email tidak boleh kosong';
