@@ -226,15 +226,15 @@ class DashboardScreen extends StatelessWidget {
               width: double.infinity,
               child: OutlinedButton.icon(
                 onPressed: () async => await authService
-//                     .logout(), // Panggil fungsi logout dari AuthService saat tombol ditekan
-//                 icon: const Icon(Icons.logout, color: Colors.red),
-//                 label: const Text(
-//                   'Logout',
-//                   style: TextStyle(
-//                     color: Colors.red,
-//                     fontWeight: FontWeight.bold,
-//                   ),
-//                 ),
+                    .logout(), // Tambah fungsi logout yang memanggil method logout dari AuthService untuk mengakhiri sesi pengguna saat ini, setelah logout StreamBuilder di main.dart akan otomatis mendeteksi perubahan status autentikasi dan mengarahkan kembali ke halaman login
+                icon: const Icon(Icons.logout, color: Colors.red),
+                label: const Text(
+                  'Logout',
+                  style: TextStyle(
+                    color: Colors.red,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
 //                 style: OutlinedButton.styleFrom(
 //                   padding: const EdgeInsets.symmetric(vertical: 14),
 //                   side: const BorderSide(color: Colors.red),
