@@ -72,31 +72,31 @@ class DashboardScreen extends StatelessWidget {
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 ),
-//                 borderRadius: BorderRadius.circular(20),
-//                 boxShadow: [
-//                   BoxShadow(
-//                     color: theme.colorScheme.primary.withValues(),
-//                     blurRadius: 20,
-//                     offset: const Offset(0, 8),
-//                   ),
-//                 ],
-//               ),
-//               child: Row(
-//                 children: [
-//                   const CircleAvatar(
-//                     radius: 30,
-//                     backgroundColor: Colors.white24,
-//                     child: Icon(Icons.person, color: Colors.white, size: 32),
-//                   ),
-//                   const SizedBox(width: 16),
-//                   Expanded(
-//                     child: Column(
-//                       crossAxisAlignment: CrossAxisAlignment.start,
-//                       children: [
-//                         const Text(
-//                           'Selamat Datang!', // Salam pembuka di dashboard
-//                           style: TextStyle(color: Colors.white70, fontSize: 14),
-//                         ),
+                borderRadius: BorderRadius.circular(20),
+                boxShadow: [
+                  BoxShadow(
+                    color: theme.colorScheme.primary.withValues(),
+                    blurRadius: 20,
+                    offset: const Offset(0, 8),
+                  ),
+                ],
+              ),
+              child: Row(
+                children: [
+                  const CircleAvatar(
+                    radius: 30,
+                    backgroundColor: Colors.white24,
+                    child: Icon(Icons.person, color: Colors.white, size: 32),
+                  ),
+                  const SizedBox(width: 16),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const Text(
+                          'Selamat Datang!', // Salam pembuka untuk pengguna yang sudah login
+                          style: TextStyle(color: Colors.white70, fontSize: 14),
+                        ),
 //                         const SizedBox(height: 4),
 //                         Text(
 //                           user?.email ??
