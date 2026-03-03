@@ -209,23 +209,23 @@ class DashboardScreen extends StatelessWidget {
                     value:
                         user?.emailVerified ==
                             true // Tambahkan tampilan status verifikasi email dengan ikon centang jika sudah terverifikasi, atau tanda seru jika belum terverifikasi
-//                         ? 'Terverifikasi'
-//                         : 'Belum Terverifikasi',
-//                     valueColor: user?.emailVerified == true
-//                         ? Colors.green
-//                         : Colors.orange,
-//                   ),
-//                 ],
-//               ),
-//             ),
+                        ? 'Terverifikasi'
+                        : 'Belum Terverifikasi',
+                    valueColor: user?.emailVerified == true
+                        ? Colors.green
+                        : Colors.orange,
+                  ),
+                ],
+              ),
+            ),
 
-//             const SizedBox(height: 24),
+            const SizedBox(height: 24),
 
-//             // TOMBOL LOGOUT
-//             SizedBox(
-//               width: double.infinity,
-//               child: OutlinedButton.icon(
-//                 onPressed: () async => await authService
+            // Tambah tombol logout di dashboard
+            SizedBox(
+              width: double.infinity,
+              child: OutlinedButton.icon(
+                onPressed: () async => await authService
 //                     .logout(), // Panggil fungsi logout dari AuthService saat tombol ditekan
 //                 icon: const Icon(Icons.logout, color: Colors.red),
 //                 label: const Text(
