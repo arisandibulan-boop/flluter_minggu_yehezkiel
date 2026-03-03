@@ -176,31 +176,31 @@ class _RegisterScreenState extends State<RegisterScreen> {
                           borderRadius: BorderRadius.circular(12),
                         ),
                       ),
-//                       child:
-//                           _isLoading // Tampilkan indikator loading saat proses registrasi sedang berlangsung, jika tidak tampilkan teks "Daftar Sekarang"
-//                           ? const SizedBox(
-//                               width: 20,
-//                               height: 20,
-//                               child: CircularProgressIndicator(
-//                                 strokeWidth: 2,
-//                                 color: Colors.white,
-//                               ),
-//                             )
-//                           : const Text(
-//                               'Daftar Sekarang',
-//                               style: TextStyle(
-//                                 fontSize: 16,
-//                                 fontWeight: FontWeight.bold,
-//                               ),
-//                             ),
-//                     ),
-//                   ],
-//                 ),
-//               ),
-//             ),
-//           ),
-//         ),
-//       ),
-//     );
-//   }
-// }
+                      child:
+                          _isLoading 
+                          ? const SizedBox(
+                              width: 20,
+                              height: 20,
+                              child: CircularProgressIndicator(
+                                strokeWidth: 2,
+                                color: Colors.white,
+                              ),
+                            )
+                          : const Text(
+                              'Daftar Sekarang',
+                              style: TextStyle(
+                                fontSize: 16,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

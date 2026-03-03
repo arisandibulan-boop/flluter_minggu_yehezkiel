@@ -1,16 +1,16 @@
-// import 'package:flutter/material.dart';
-// import 'package:firebase_auth/firebase_auth.dart';
-// import '../services/auth_service.dart';
+import 'package:flutter/material.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import '../services/auth_service.dart';
 
-// class DashboardScreen extends StatelessWidget {
-//   const DashboardScreen({super.key});
+class DashboardScreen extends StatelessWidget {
+  const DashboardScreen({super.key});
 
-//   @override
-//   Widget build(BuildContext context) {
-//     // Dapatkan user yang sedang login untuk menampilkan informasi di dashboard
-//     final User? user = FirebaseAuth.instance.currentUser;
-//     final authService = AuthService();
-//     final theme = Theme.of(context);
+  @override
+  Widget build(BuildContext context) {
+    // Dapatkan user yang sedang login dari FirebaseAuth dan instance AuthService untuk menangani logout, serta theme untuk styling
+    final User? user = FirebaseAuth.instance.currentUser;
+    final authService = AuthService();
+    final theme = Theme.of(context);
 
 //     return Scaffold(
 //       backgroundColor: Colors.grey.shade100,
