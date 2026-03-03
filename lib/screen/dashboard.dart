@@ -178,13 +178,13 @@ class DashboardScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
 
-//             Card(
-//               elevation: 0,
-//               color: Colors.white,
-//               shape: RoundedRectangleBorder(
-//                 borderRadius: BorderRadius.circular(16),
-//                 side: BorderSide(color: Colors.grey.shade200),
-//               ),
+            Card( // Tambah kartu informasi akun dengan detail email, user ID, dan status verifikasi email
+              elevation: 0,
+              color: Colors.white,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+                side: BorderSide(color: Colors.grey.shade200),
+              ),
 //               child: Column(
 //                 children: [
 //                   _InfoTile(
