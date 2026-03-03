@@ -202,13 +202,13 @@ class DashboardScreen extends StatelessWidget {
                         user?.uid.substring(0, 16) ??
                         '-', // Tambah tampilan user ID dengan memotong UID yang panjang menjadi 16 karakter pertama untuk ditampilkan di dashboard
                   ),
-//                   const Divider(height: 1, indent: 56),
-//                   _InfoTile(
-//                     icon: Icons.verified_outlined,
-//                     label: 'Status Email',
-//                     value:
-//                         user?.emailVerified ==
-//                             true // Tampilkan status verifikasi email
+                  const Divider(height: 1, indent: 56),
+                  _InfoTile(
+                    icon: Icons.verified_outlined,
+                    label: 'Status Email',
+                    value:
+                        user?.emailVerified ==
+                            true // Tambahkan tampilan status verifikasi email dengan ikon centang jika sudah terverifikasi, atau tanda seru jika belum terverifikasi
 //                         ? 'Terverifikasi'
 //                         : 'Belum Terverifikasi',
 //                     valueColor: user?.emailVerified == true
