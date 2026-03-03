@@ -54,24 +54,24 @@ class DashboardScreen extends StatelessWidget {
         ],
       ),
 
-//       body: SingleChildScrollView(
-//         padding: const EdgeInsets.all(16),
-//         child: Column(
-//           crossAxisAlignment: CrossAxisAlignment.start,
-//           children: [
-//             // Header dengan nama pengguna dan status email
-//             Container(
-//               width: double.infinity,
-//               padding: const EdgeInsets.all(24),
-//               decoration: BoxDecoration(
-//                 gradient: LinearGradient(
-//                   colors: [
-//                     theme.colorScheme.primary,
-//                     theme.colorScheme.primary.withBlue(255),
-//                   ],
-//                   begin: Alignment.topLeft,
-//                   end: Alignment.bottomRight,
-//                 ),
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // HEADER DENGAN NAMA PENGGUNA DAN STATUS VERIFIKASI
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(24),
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [
+                    theme.colorScheme.primary,
+                    theme.colorScheme.primary.withBlue(255),
+                  ],
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                ),
 //                 borderRadius: BorderRadius.circular(20),
 //                 boxShadow: [
 //                   BoxShadow(
