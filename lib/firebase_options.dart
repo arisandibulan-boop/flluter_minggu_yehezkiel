@@ -20,44 +20,45 @@ class DefaultFirebaseOptions { // Kelas untuk menyimpan konfigurasi Firebase unt
       return web;
     }
     switch (defaultTargetPlatform) { // Deteksi platform saat ini dan kembalikan konfigurasi yang sesuai
-//       case TargetPlatform.android:
-//         return android;
-//       case TargetPlatform.iOS:
-//         throw UnsupportedError(
-//           'DefaultFirebaseOptions have not been configured for ios - '
-//           'you can reconfigure this by running the FlutterFire CLI again.',
-//         );
-//       case TargetPlatform.macOS:
-//         throw UnsupportedError(
-//           'DefaultFirebaseOptions have not been configured for macos - '
-//           'you can reconfigure this by running the FlutterFire CLI again.',
-//         );
-//       case TargetPlatform.windows:
-//         throw UnsupportedError(
-//           'DefaultFirebaseOptions have not been configured for windows - '
-//           'you can reconfigure this by running the FlutterFire CLI again.',
-//         );
-//       case TargetPlatform.linux:
-//         throw UnsupportedError(
-//           'DefaultFirebaseOptions have not been configured for linux - '
-//           'you can reconfigure this by running the FlutterFire CLI again.',
-//         );
-//       default:
-//         throw UnsupportedError(
-//           'DefaultFirebaseOptions are not supported for this platform.',
-//         );
-//     }
-//   }
+      case TargetPlatform.android:
+        return android;
+      case TargetPlatform.iOS:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for ios - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
+      case TargetPlatform.macOS:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for macos - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
+      case TargetPlatform.windows:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for windows - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
+      case TargetPlatform.linux:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for linux - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
+      default:
+        throw UnsupportedError(
+          'DefaultFirebaseOptions are not supported for this platform.',
+        );
+    }
+  }
 
-//   static final FirebaseOptions web = FirebaseOptions(
-//     apiKey: 'AIzaSyAxgqMPQTLudVzW6W0K-9u_a18rTc8AVZU',
-//     appId: '1:524625745524:web:6aa22f5fecc6bedc03e321',
-//     messagingSenderId: '524625745524',
-//     projectId: 'latihan-flutter-minggu',
-//     authDomain: 'latihan-flutter-minggu.firebaseapp.com',
-//     storageBucket: 'latihan-flutter-minggu.firebasestorage.app',
-//     measurementId: 'G-42RGBST05B',
-//   );
+  // Konfigurasi Firebase untuk platform web, diisi dengan nilai yang sesuai dari proyek Firebase
+  static final FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyAxgqMPQTLudVzW6W0K-9u_a18rTc8AVZU',
+    appId: '1:524625745524:web:6aa22f5fecc6bedc03e321',
+    messagingSenderId: '524625745524',
+    projectId: 'latihan-flutter-minggu',
+    authDomain: 'latihan-flutter-minggu.firebaseapp.com',
+    storageBucket: 'latihan-flutter-minggu.firebasestorage.app',
+    measurementId: 'G-42RGBST05B',
+  );
 
 //   static final FirebaseOptions android = FirebaseOptions(
 //     apiKey: 'AIzaSyAIEtC6YzH5KEhxL_beTpLo3Fl92yo3V_c',
