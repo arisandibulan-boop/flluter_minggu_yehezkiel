@@ -111,17 +111,17 @@ class DashboardScreen extends StatelessWidget {
                               .ellipsis, // Tambahkan elipsis jika email terlalu panjang untuk ditampilkan dalam satu baris
                         ),
                         const SizedBox(height: 4),
-//                         Container(
-//                           padding: const EdgeInsets.symmetric(
-//                             horizontal: 8,
-//                             vertical: 2,
-//                           ),
-//                           decoration: BoxDecoration(
-//                             color: Colors.white24,
-//                             borderRadius: BorderRadius.circular(20),
-//                           ),
-//                           child: const Text(
-//                             '✓ Terverifikasi',
+                        Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 8,
+                            vertical: 2,
+                          ),
+                          decoration: BoxDecoration(
+                            color: Colors.white24,
+                            borderRadius: BorderRadius.circular(20),
+                          ),
+                          child: const Text(
+                            '✓ Terverifikasi', // Tampilkan status verifikasi email (hardcoded sebagai "Terverifikasi" untuk contoh ini, bisa diubah sesuai dengan status sebenarnya dari user.emailVerified)
 
 //                             style: TextStyle(color: Colors.white, fontSize: 12),
 //                           ),
