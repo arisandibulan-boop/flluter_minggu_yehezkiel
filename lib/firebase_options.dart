@@ -2,23 +2,23 @@
 // // // ignore_for_file: type=lint
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions; // import firebase_core untuk FirebaseOptions
 import 'package:flutter/foundation.dart' // import foundation untuk mendeteksi platform saat ini
-//     show defaultTargetPlatform, kIsWeb, TargetPlatform;
+    show defaultTargetPlatform, kIsWeb, TargetPlatform;
 
-// /// Default [FirebaseOptions] for use with your Firebase apps.
-// ///
-// /// Example:
-// /// ```dart
-// /// import 'firebase_options.dart';
-// /// // ...
-// /// await Firebase.initializeApp(
-// ///   options: DefaultFirebaseOptions.currentPlatform,
-// /// );
-// /// ```
-// class DefaultFirebaseOptions {
-//   static FirebaseOptions get currentPlatform {
-//     if (kIsWeb) {
-//       return web;
-//     }
+/// Default [FirebaseOptions] for use with your Firebase apps.
+///
+/// Example:
+/// ```dart
+/// import 'firebase_options.dart';
+/// // ...
+/// await Firebase.initializeApp(
+///   options: DefaultFirebaseOptions.currentPlatform,
+/// );
+/// ```
+class DefaultFirebaseOptions { // Kelas untuk menyimpan konfigurasi Firebase untuk berbagai platform
+  static FirebaseOptions get currentPlatform {
+    if (kIsWeb) {
+      return web;
+    }
 //     switch (defaultTargetPlatform) {
 //       case TargetPlatform.android:
 //         return android;
