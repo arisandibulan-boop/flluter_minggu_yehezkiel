@@ -31,12 +31,14 @@ class DashboardScreen extends StatelessWidget {
             ), // Tombol notifikasi (belum ada fungsionalitas, hanya sebagai placeholder)
             onPressed: () {},
           ),
-          PopupMenuButton( // Tombol menu untuk opsi logout
+          PopupMenuButton(
+            // Tombol menu untuk opsi logout
             icon: const CircleAvatar(
               backgroundColor: Colors.white24,
               child: Icon(Icons.person, color: Colors.white, size: 20),
             ),
-            itemBuilder: (context) => [ // Daftar item menu, dalam hal ini hanya ada satu opsi yaitu Logout
+            itemBuilder: (context) => [
+              // Daftar item menu, dalam hal ini hanya ada satu opsi yaitu Logout
               PopupMenuItem(
                 child: const ListTile(
                   leading: Icon(Icons.logout, color: Colors.red),
@@ -121,7 +123,7 @@ class DashboardScreen extends StatelessWidget {
                             borderRadius: BorderRadius.circular(20),
                           ),
                           child: const Text(
-                            '✓ Terverifikasi', // Tampilkan status verifikasi email 
+                            '✓ Terverifikasi', // Tampilkan status verifikasi email
 
                             style: TextStyle(color: Colors.white, fontSize: 12),
                           ),
@@ -178,7 +180,8 @@ class DashboardScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
 
-            Card( // Tambah kartu informasi akun dengan detail email, user ID, dan status verifikasi email
+            Card(
+              // Tambah kartu informasi akun dengan detail email, user ID, dan status verifikasi email
               elevation: 0,
               color: Colors.white,
               shape: RoundedRectangleBorder(
@@ -188,11 +191,10 @@ class DashboardScreen extends StatelessWidget {
               child: Column(
                 children: [
                   _InfoTile(
-                    icon: Icons.email_outlined, // Tambah ikon untuk informasi email
+                    icon: Icons
+                        .email_outlined, // Tambah ikon untuk informasi email
                     label: 'Email',
-                    value:
-                        user?.email ??
-                        '-', // Tambah tampilan email pengguna
+                    value: user?.email ?? '-', // Tambah tampilan email pengguna
                   ),
                   const Divider(height: 1, indent: 56),
                   _InfoTile(
@@ -265,8 +267,8 @@ class _StatCard extends StatelessWidget {
     required this.color,
   });
 
-  @override 
-  Widget build(BuildContext context) { 
+  @override
+  Widget build(BuildContext context) {
     return Expanded(
       child: Container(
         padding: const EdgeInsets.all(16),
@@ -313,21 +315,21 @@ class _InfoTile extends StatelessWidget {
     this.valueColor,
   });
 
-//   @override
-//   Widget build(BuildContext context) {
-//     return ListTile(
-//       leading: Icon(icon, color: Theme.of(context).colorScheme.primary),
-//       title: Text(
-//         label,
-//         style: TextStyle(color: Colors.grey.shade600, fontSize: 13),
-//       ),
-//       subtitle: Text(
-//         value,
-//         style: TextStyle(
-//           fontWeight: FontWeight.w600,
-//           color: valueColor ?? Colors.black87,
-//         ),
-//       ),
-//     );
-//   }
-// }
+  @override
+  Widget build(BuildContext context) {
+    return ListTile(
+      leading: Icon(icon, color: Theme.of(context).colorScheme.primary),
+      title: Text(
+        label,
+        style: TextStyle(color: Colors.grey.shade600, fontSize: 13),
+      ),
+      subtitle: Text(
+        value,
+        style: TextStyle(
+          fontWeight: FontWeight.w600,
+          color: valueColor ?? Colors.black87,
+        ),
+      ),
+    );
+  }
+}
