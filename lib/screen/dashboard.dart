@@ -101,16 +101,16 @@ class DashboardScreen extends StatelessWidget {
                         Text(
                           user?.email ??
                               'User', // Tampilkan email pengguna sebagai nama (jika tersedia)
-//                           style: const TextStyle(
-//                             color: Colors.white,
-//                             fontWeight: FontWeight.bold,
-//                             fontSize: 16,
-//                           ),
-//                           maxLines: 1,
-//                           overflow: TextOverflow
-//                               .ellipsis, // Jika email terlalu panjang, tampilkan dengan elipsis
-//                         ),
-//                         const SizedBox(height: 4),
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 16,
+                          ),
+                          maxLines: 1,
+                          overflow: TextOverflow
+                              .ellipsis, // Tambahkan elipsis jika email terlalu panjang untuk ditampilkan dalam satu baris
+                        ),
+                        const SizedBox(height: 4),
 //                         Container(
 //                           padding: const EdgeInsets.symmetric(
 //                             horizontal: 8,
