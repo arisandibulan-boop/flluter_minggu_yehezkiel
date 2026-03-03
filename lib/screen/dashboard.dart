@@ -36,13 +36,13 @@ class DashboardScreen extends StatelessWidget {
               backgroundColor: Colors.white24,
               child: Icon(Icons.person, color: Colors.white, size: 20),
             ),
-//             itemBuilder: (context) => [
-//               PopupMenuItem(
-//                 child: const ListTile(
-//                   leading: Icon(Icons.logout, color: Colors.red),
-//                   title: Text('Logout'),
-//                   contentPadding: EdgeInsets.zero,
-//                 ),
+            itemBuilder: (context) => [ // Daftar item menu, dalam hal ini hanya ada satu opsi yaitu Logout
+              PopupMenuItem(
+                child: const ListTile(
+                  leading: Icon(Icons.logout, color: Colors.red),
+                  title: Text('Logout'),
+                  contentPadding: EdgeInsets.zero,
+                ),
 //                 onTap: () async {
 //                   await authService.logout();
 //                   // Setelah logout, StreamBuilder di main.dart akan otomatis mendeteksi perubahan status autentikasi dan mengarahkan kembali ke halaman login
