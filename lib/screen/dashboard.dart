@@ -235,28 +235,28 @@ class DashboardScreen extends StatelessWidget {
                     fontWeight: FontWeight.bold,
                   ),
                 ),
-//                 style: OutlinedButton.styleFrom(
-//                   padding: const EdgeInsets.symmetric(vertical: 14),
-//                   side: const BorderSide(color: Colors.red),
-//                   shape: RoundedRectangleBorder(
-//                     borderRadius: BorderRadius.circular(12),
-//                   ),
-//                 ),
-//               ),
-//             ),
-//             const SizedBox(height: 32),
-//           ],
-//         ),
-//       ),
-//     );
-//   }
-// }
+                style: OutlinedButton.styleFrom(
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                  side: const BorderSide(color: Colors.red),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(height: 32),
+          ],
+        ),
+      ),
+    );
+  }
+}
 
-// // Widget untuk menampilkan kartu statistik tugas dengan ikon, label, dan nilai
-// class _StatCard extends StatelessWidget {
-//   final IconData icon;
-//   final String label, value;
-//   final Color color;
+// Widget untuk menampilkan kartu statistik dengan ikon, label, nilai, dan warna yang sesuai (misalnya total tugas, tugas selesai, tugas pending)
+class _StatCard extends StatelessWidget {
+  final IconData icon;
+  final String label, value;
+  final Color color;
 
 //   const _StatCard({
 //     required this.icon,
