@@ -171,12 +171,12 @@ class DashboardScreen extends StatelessWidget {
 
             const SizedBox(height: 24),
 
-//             // INFORMASI AKUN
-//             const Text(
-//               'Informasi Akun',
-//               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
-//             ),
-//             const SizedBox(height: 12),
+            // Tambah informasi akun pengguna di dashboard
+            const Text(
+              'Informasi Akun',
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+            ),
+            const SizedBox(height: 12),
 
 //             Card(
 //               elevation: 0,
