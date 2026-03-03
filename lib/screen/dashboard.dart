@@ -21,16 +21,16 @@ class DashboardScreen extends StatelessWidget {
           'Dashboard',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-//         backgroundColor: theme.colorScheme.primary,
-//         foregroundColor: Colors.white,
-//         elevation: 0,
-//         actions: [
-//           IconButton(
-//             icon: const Icon(
-//               Icons.notifications_outlined,
-//             ), // Tombol notifikasi (belum diimplementasikan)
-//             onPressed: () {},
-//           ),
+        backgroundColor: theme.colorScheme.primary,
+        foregroundColor: Colors.white,
+        elevation: 0,
+        actions: [
+          IconButton(
+            icon: const Icon(
+              Icons.notifications_outlined,
+            ), // Tombol notifikasi (belum ada fungsionalitas, hanya sebagai placeholder)
+            onPressed: () {},
+          ),
 //           PopupMenuButton(
 //             icon: const CircleAvatar(
 //               backgroundColor: Colors.white24,
