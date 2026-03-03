@@ -12,15 +12,15 @@ class DashboardScreen extends StatelessWidget {
     final authService = AuthService();
     final theme = Theme.of(context);
 
-//     return Scaffold(
-//       backgroundColor: Colors.grey.shade100,
+    return Scaffold(
+      backgroundColor: Colors.grey.shade100,
 
-//       // AppBar dengan nama pengguna dan tombol logout
-//       appBar: AppBar(
-//         title: const Text(
-//           'Dashboard',
-//           style: TextStyle(fontWeight: FontWeight.bold),
-//         ),
+      // AppBar dengan nama pengguna dan tombol logout
+      appBar: AppBar(
+        title: const Text(
+          'Dashboard',
+          style: TextStyle(fontWeight: FontWeight.bold),
+        ),
 //         backgroundColor: theme.colorScheme.primary,
 //         foregroundColor: Colors.white,
 //         elevation: 0,
