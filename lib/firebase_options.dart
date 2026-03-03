@@ -19,7 +19,7 @@ class DefaultFirebaseOptions { // Kelas untuk menyimpan konfigurasi Firebase unt
     if (kIsWeb) {
       return web;
     }
-//     switch (defaultTargetPlatform) {
+    switch (defaultTargetPlatform) { // Deteksi platform saat ini dan kembalikan konfigurasi yang sesuai
 //       case TargetPlatform.android:
 //         return android;
 //       case TargetPlatform.iOS:
