@@ -97,10 +97,10 @@ class DashboardScreen extends StatelessWidget {
                           'Selamat Datang!', // Salam pembuka untuk pengguna yang sudah login
                           style: TextStyle(color: Colors.white70, fontSize: 14),
                         ),
-//                         const SizedBox(height: 4),
-//                         Text(
-//                           user?.email ??
-//                               'User', // Tampilkan email pengguna sebagai nama (jika tersedia)
+                        const SizedBox(height: 4),
+                        Text(
+                          user?.email ??
+                              'User', // Tampilkan email pengguna sebagai nama (jika tersedia)
 //                           style: const TextStyle(
 //                             color: Colors.white,
 //                             fontWeight: FontWeight.bold,
