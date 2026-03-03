@@ -151,14 +151,14 @@ class DashboardScreen extends StatelessWidget {
                   color: Colors.blue,
                 ),
                 const SizedBox(width: 12),
-//                 _StatCard(
-//                   icon: Icons
-//                       .check_circle_outline, // Ikon untuk tugas yang sudah selesai
-//                   label: 'Selesai',
-//                   value: '8',
-//                   color: Colors.green,
-//                 ),
-//                 const SizedBox(width: 12),
+                _StatCard(
+                  icon: Icons
+                      .check_circle_outline, // Tambah ikon untuk tugas yang sudah selesai
+                  label: 'Selesai',
+                  value: '8',
+                  color: Colors.green,
+                ),
+                const SizedBox(width: 12),
 //                 _StatCard(
 //                   icon: Icons
 //                       .pending_actions, // Ikon untuk tugas yang masih pending
