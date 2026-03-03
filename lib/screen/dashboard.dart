@@ -121,26 +121,26 @@ class DashboardScreen extends StatelessWidget {
                             borderRadius: BorderRadius.circular(20),
                           ),
                           child: const Text(
-                            '✓ Terverifikasi', // Tampilkan status verifikasi email (hardcoded sebagai "Terverifikasi" untuk contoh ini, bisa diubah sesuai dengan status sebenarnya dari user.emailVerified)
+                            '✓ Terverifikasi', // Tampilkan status verifikasi email 
 
-//                             style: TextStyle(color: Colors.white, fontSize: 12),
-//                           ),
-//                         ),
-//                       ],
-//                     ),
-//                   ),
-//                 ],
-//               ),
-//             ),
+                            style: TextStyle(color: Colors.white, fontSize: 12),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
 
-//             const SizedBox(height: 24),
+            const SizedBox(height: 24),
 
-//             // STATISTIK RINGKASAN TUGAS
-//             const Text(
-//               'Ringkasan',
-//               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
-//             ),
-//             const SizedBox(height: 12),
+            // Tambah ringkasan tugas atau informasi di dashboard
+            const Text(
+              'Ringkasan',
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+            ),
+            const SizedBox(height: 12),
 
 //             Row(
 //               children: [
