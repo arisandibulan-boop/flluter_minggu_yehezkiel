@@ -258,52 +258,52 @@ class _StatCard extends StatelessWidget {
   final String label, value;
   final Color color;
 
-//   const _StatCard({
-//     required this.icon,
-//     required this.label,
-//     required this.value,
-//     required this.color,
-//   });
+  const _StatCard({
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.color,
+  });
 
-//   @override
-//   Widget build(BuildContext context) {
-//     return Expanded(
-//       child: Container(
-//         padding: const EdgeInsets.all(16),
-//         decoration: BoxDecoration(
-//           color: color.withValues(),
-//           borderRadius: BorderRadius.circular(16),
-//           border: Border.all(color: color.withValues()),
-//         ),
-//         child: Column(
-//           crossAxisAlignment: CrossAxisAlignment.start,
-//           children: [
-//             Icon(icon, color: color, size: 24),
-//             const SizedBox(height: 8),
-//             Text(
-//               value,
-//               style: TextStyle(
-//                 fontSize: 22,
-//                 fontWeight: FontWeight.bold,
-//                 color: color,
-//               ),
-//             ),
-//             Text(
-//               label,
-//               style: TextStyle(fontSize: 11, color: Colors.grey.shade600),
-//             ),
-//           ],
-//         ),
-//       ),
-//     );
-//   }
-// }
+  @override 
+  Widget build(BuildContext context) { 
+    return Expanded(
+      child: Container(
+        padding: const EdgeInsets.all(16),
+        decoration: BoxDecoration(
+          color: color.withValues(),
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: color.withValues()),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Icon(icon, color: color, size: 24),
+            const SizedBox(height: 8),
+            Text(
+              value,
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.bold,
+                color: color,
+              ),
+            ),
+            Text(
+              label,
+              style: TextStyle(fontSize: 11, color: Colors.grey.shade600),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
 
-// class _InfoTile extends StatelessWidget {
-//   // Widget untuk menampilkan informasi akun dengan ikon, label, dan nilai (misalnya email, user ID, status email)
-//   final IconData icon;
-//   final String label, value;
-//   final Color? valueColor;
+class _InfoTile extends StatelessWidget {
+  // Widget untuk menampilkan informasi akun dengan ikon, label, nilai, dan warna nilai (opsional) yang sesuai (misalnya email, user ID, status verifikasi email)
+  final IconData icon;
+  final String label, value;
+  final Color? valueColor;
 
 //   const _InfoTile({
 //     // Konstruktor untuk widget informasi akun dengan parameter ikon, label, nilai, dan warna nilai (opsional)
