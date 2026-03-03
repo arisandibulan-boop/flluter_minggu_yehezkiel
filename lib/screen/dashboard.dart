@@ -142,15 +142,15 @@ class DashboardScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
 
-//             Row(
-//               children: [
-//                 _StatCard(
-//                   icon: Icons.task_alt, // Ikon untuk total tugas
-//                   label: 'Total Tugas',
-//                   value: '12',
-//                   color: Colors.blue,
-//                 ),
-//                 const SizedBox(width: 12),
+            Row(
+              children: [
+                _StatCard(
+                  icon: Icons.task_alt, // Tambah ikon untuk total tugas
+                  label: 'Total Tugas',
+                  value: '12',
+                  color: Colors.blue,
+                ),
+                const SizedBox(width: 12),
 //                 _StatCard(
 //                   icon: Icons
 //                       .check_circle_outline, // Ikon untuk tugas yang sudah selesai
