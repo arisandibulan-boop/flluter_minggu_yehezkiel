@@ -43,16 +43,16 @@ class DashboardScreen extends StatelessWidget {
                   title: Text('Logout'),
                   contentPadding: EdgeInsets.zero,
                 ),
-//                 onTap: () async {
-//                   await authService.logout();
-//                   // Setelah logout, StreamBuilder di main.dart akan otomatis mendeteksi perubahan status autentikasi dan mengarahkan kembali ke halaman login
-//                 },
-//               ),
-//             ],
-//           ),
-//           const SizedBox(width: 8),
-//         ],
-//       ),
+                onTap: () async {
+                  await authService.logout();
+                  // Setelah logout, StreamBuilder di main.dart akan otomatis mendeteksi perubahan status autentikasi dan mengarahkan kembali ke halaman login
+                },
+              ),
+            ],
+          ),
+          const SizedBox(width: 8),
+        ],
+      ),
 
 //       body: SingleChildScrollView(
 //         padding: const EdgeInsets.all(16),
