@@ -305,13 +305,13 @@ class _InfoTile extends StatelessWidget {
   final String label, value;
   final Color? valueColor;
 
-//   const _InfoTile({
-//     // Konstruktor untuk widget informasi akun dengan parameter ikon, label, nilai, dan warna nilai (opsional)
-//     required this.icon,
-//     required this.label,
-//     required this.value,
-//     this.valueColor,
-//   });
+  const _InfoTile({
+    // Konstruktor untuk widget _InfoTile yang menerima parameter ikon, label, nilai, dan warna nilai (opsional) untuk menampilkan informasi akun pengguna di dashboard
+    required this.icon,
+    required this.label,
+    required this.value,
+    this.valueColor,
+  });
 
 //   @override
 //   Widget build(BuildContext context) {
