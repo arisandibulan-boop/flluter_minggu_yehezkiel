@@ -31,11 +31,11 @@ class DashboardScreen extends StatelessWidget {
             ), // Tombol notifikasi (belum ada fungsionalitas, hanya sebagai placeholder)
             onPressed: () {},
           ),
-//           PopupMenuButton(
-//             icon: const CircleAvatar(
-//               backgroundColor: Colors.white24,
-//               child: Icon(Icons.person, color: Colors.white, size: 20),
-//             ),
+          PopupMenuButton( // Tombol menu untuk opsi logout
+            icon: const CircleAvatar(
+              backgroundColor: Colors.white24,
+              child: Icon(Icons.person, color: Colors.white, size: 20),
+            ),
 //             itemBuilder: (context) => [
 //               PopupMenuItem(
 //                 child: const ListTile(
