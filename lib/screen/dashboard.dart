@@ -189,10 +189,10 @@ class DashboardScreen extends StatelessWidget {
                 children: [
                   _InfoTile(
                     icon: Icons.email_outlined, // Tambah ikon untuk informasi email
-//                     label: 'Email',
-//                     value:
-//                         user?.email ??
-//                         '-', // Tampilkan email pengguna atau '-' jika tidak tersedia
+                    label: 'Email',
+                    value:
+                        user?.email ??
+                        '-', // Tambah tampilan email pengguna
 //                   ),
 //                   const Divider(height: 1, indent: 56),
 //                   _InfoTile(
