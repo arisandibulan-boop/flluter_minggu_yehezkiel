@@ -193,15 +193,15 @@ class DashboardScreen extends StatelessWidget {
                     value:
                         user?.email ??
                         '-', // Tambah tampilan email pengguna
-//                   ),
-//                   const Divider(height: 1, indent: 56),
-//                   _InfoTile(
-//                     icon: Icons.badge_outlined,
-//                     label: 'User ID',
-//                     value:
-//                         user?.uid.substring(0, 16) ??
-//                         '-', // Tampilkan sebagian UID pengguna untuk keamanan
-//                   ),
+                  ),
+                  const Divider(height: 1, indent: 56),
+                  _InfoTile(
+                    icon: Icons.badge_outlined,
+                    label: 'User ID',
+                    value:
+                        user?.uid.substring(0, 16) ??
+                        '-', // Tambah tampilan user ID dengan memotong UID yang panjang menjadi 16 karakter pertama untuk ditampilkan di dashboard
+                  ),
 //                   const Divider(height: 1, indent: 56),
 //                   _InfoTile(
 //                     icon: Icons.verified_outlined,
