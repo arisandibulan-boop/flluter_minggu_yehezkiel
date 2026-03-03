@@ -185,10 +185,10 @@ class DashboardScreen extends StatelessWidget {
                 borderRadius: BorderRadius.circular(16),
                 side: BorderSide(color: Colors.grey.shade200),
               ),
-//               child: Column(
-//                 children: [
-//                   _InfoTile(
-//                     icon: Icons.email_outlined,
+              child: Column(
+                children: [
+                  _InfoTile(
+                    icon: Icons.email_outlined, // Tambah ikon untuk informasi email
 //                     label: 'Email',
 //                     value:
 //                         user?.email ??
