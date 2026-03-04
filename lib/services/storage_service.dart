@@ -19,6 +19,6 @@ class StorageService { // Kelas untuk mengelola penyimpanan file di Firebase Sto
 
     await ref.putData(bytes); // Unggah data file ke Firebase Storage menggunakan metode putData
 
-//     return await ref.getDownloadURL();
-//   }
-// }
+    return await ref.getDownloadURL();
+  }
+} // Setelah file berhasil diunggah, dapatkan URL unduhan dari Firebase Storage dan kembalikan sebagai hasil fungsi uploadFoto, yang nantinya bisa disimpan di Firestore sebagai bagian dari data pengguna untuk menampilkan foto profil pengguna di aplikasi
