@@ -1,5 +1,5 @@
 import 'package:firebase_storage/firebase_storage.dart'; // Import Firebase Storage untuk mengelola penyimpanan file di Firebase
-// import 'package:image_picker/image_picker.dart';
+import 'package:image_picker/image_picker.dart'; // Import Image Picker untuk memilih gambar dari galeri atau kamera
 
 // class StorageService {
 //   Future<String?> uploadFoto() async {
