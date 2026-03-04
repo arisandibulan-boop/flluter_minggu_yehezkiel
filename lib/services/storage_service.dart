@@ -3,9 +3,9 @@ import 'package:image_picker/image_picker.dart'; // Import Image Picker untuk me
 
 class StorageService { // Kelas untuk mengelola penyimpanan file di Firebase Storage
   Future<String?> uploadFoto() async {
-//     final picker = ImagePicker();
-//     final pickedFile =
-//         await picker.pickImage(source: ImageSource.gallery);
+    final picker = ImagePicker();
+    final pickedFile =
+        await picker.pickImage(source: ImageSource.gallery); // Gunakan Image Picker untuk memilih gambar dari galeri, bisa juga menggunakan ImageSource.camera untuk mengambil foto langsung dari kamera
 
 //     if (pickedFile == null) return null;
 
