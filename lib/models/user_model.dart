@@ -1,0 +1,23 @@
+class UserModel {
+  final String uid;
+  final String nama;
+  final String email;
+  final String fotoUrl;
+
+  UserModel({
+    required this.uid,
+    required this.nama,
+    required this.email,
+    required this.fotoUrl,
+  });
+
+  Map<String, dynamic> toMap() {
+    return {
+      'uid': uid,
+      'nama': nama,
+      'email': email,
+      'foto_url': fotoUrl,
+      'created_at': DateTime.now(),
+    };
+  }
+}
