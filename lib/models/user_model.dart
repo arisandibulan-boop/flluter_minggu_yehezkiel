@@ -11,13 +11,13 @@ class UserModel { // Tambah Model untuk menyimpan data pengguna
     required this.fotoUrl,
   });
 
-//   Map<String, dynamic> toMap() {
-//     return {
-//       'uid': uid,
-//       'nama': nama,
-//       'email': email,
-//       'foto_url': fotoUrl,
-//       'created_at': DateTime.now(),
-//     };
-//   }
-// }
+  Map<String, dynamic> toMap() { // Tambah metode untuk mengubah data pengguna menjadi Map agar bisa disimpan di Firestore
+    return {
+      'uid': uid,
+      'nama': nama,
+      'email': email,
+      'foto_url': fotoUrl,
+      'created_at': DateTime.now(),
+    };
+  }
+}
