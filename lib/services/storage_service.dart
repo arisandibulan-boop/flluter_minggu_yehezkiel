@@ -14,8 +14,8 @@ class StorageService { // Kelas untuk mengelola penyimpanan file di Firebase Sto
     String fileName =
         DateTime.now().millisecondsSinceEpoch.toString(); // Buat nama file unik berdasarkan timestamp saat ini untuk menghindari konflik nama file di Firebase Storage
 
-//     final ref = FirebaseStorage.instance
-//         .ref('profile_images/$fileName.jpg');
+    final ref = FirebaseStorage.instance
+        .ref('profile_images/$fileName.jpg'); // Buat referensi ke lokasi penyimpanan di Firebase Storage, dalam folder "profile_images" dengan nama file yang sudah dibuat
 
 //     await ref.putData(bytes);
 
