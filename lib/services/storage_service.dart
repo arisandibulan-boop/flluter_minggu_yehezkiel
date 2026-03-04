@@ -9,7 +9,7 @@ class StorageService { // Kelas untuk mengelola penyimpanan file di Firebase Sto
 
     if (pickedFile == null) return null; // Jika tidak ada file yang dipilih, kembalikan null
 
-//     final bytes = await pickedFile.readAsBytes();
+    final bytes = await pickedFile.readAsBytes(); // Baca file yang dipilih sebagai bytes untuk diunggah ke Firebase Storage
 
 //     String fileName =
 //         DateTime.now().millisecondsSinceEpoch.toString();
