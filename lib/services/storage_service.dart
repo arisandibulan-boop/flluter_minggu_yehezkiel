@@ -1,0 +1,24 @@
+import 'package:firebase_storage/firebase_storage.dart'; // Import Firebase Storage untuk mengelola penyimpanan file di Firebase
+// import 'package:image_picker/image_picker.dart';
+
+// class StorageService {
+//   Future<String?> uploadFoto() async {
+//     final picker = ImagePicker();
+//     final pickedFile =
+//         await picker.pickImage(source: ImageSource.gallery);
+
+//     if (pickedFile == null) return null;
+
+//     final bytes = await pickedFile.readAsBytes();
+
+//     String fileName =
+//         DateTime.now().millisecondsSinceEpoch.toString();
+
+//     final ref = FirebaseStorage.instance
+//         .ref('profile_images/$fileName.jpg');
+
+//     await ref.putData(bytes);
+
+//     return await ref.getDownloadURL();
+//   }
+// }
