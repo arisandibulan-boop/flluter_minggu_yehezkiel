@@ -1,23 +1,23 @@
-class UserModel {
+class UserModel { // Model untuk menyimpan data pengguna
   final String uid;
   final String nama;
   final String email;
   final String fotoUrl;
 
-  UserModel({
-    required this.uid,
-    required this.nama,
-    required this.email,
-    required this.fotoUrl,
-  });
+//   UserModel({
+//     required this.uid,
+//     required this.nama,
+//     required this.email,
+//     required this.fotoUrl,
+//   });
 
-  Map<String, dynamic> toMap() {
-    return {
-      'uid': uid,
-      'nama': nama,
-      'email': email,
-      'foto_url': fotoUrl,
-      'created_at': DateTime.now(),
-    };
-  }
-}
+//   Map<String, dynamic> toMap() {
+//     return {
+//       'uid': uid,
+//       'nama': nama,
+//       'email': email,
+//       'foto_url': fotoUrl,
+//       'created_at': DateTime.now(),
+//     };
+//   }
+// }
