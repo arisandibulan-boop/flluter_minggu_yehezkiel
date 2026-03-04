@@ -1,15 +1,15 @@
-class UserModel { // Model untuk menyimpan data pengguna
+class UserModel { // Tambah Model untuk menyimpan data pengguna
   final String uid;
   final String nama;
   final String email;
   final String fotoUrl;
 
-//   UserModel({
-//     required this.uid,
-//     required this.nama,
-//     required this.email,
-//     required this.fotoUrl,
-//   });
+  UserModel({ // Tambah konstruktor untuk inisialisasi data pengguna
+    required this.uid,
+    required this.nama,
+    required this.email,
+    required this.fotoUrl,
+  });
 
 //   Map<String, dynamic> toMap() {
 //     return {
