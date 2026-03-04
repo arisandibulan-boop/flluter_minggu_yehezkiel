@@ -17,7 +17,7 @@ class StorageService { // Kelas untuk mengelola penyimpanan file di Firebase Sto
     final ref = FirebaseStorage.instance
         .ref('profile_images/$fileName.jpg'); // Buat referensi ke lokasi penyimpanan di Firebase Storage, dalam folder "profile_images" dengan nama file yang sudah dibuat
 
-//     await ref.putData(bytes);
+    await ref.putData(bytes); // Unggah data file ke Firebase Storage menggunakan metode putData
 
 //     return await ref.getDownloadURL();
 //   }
