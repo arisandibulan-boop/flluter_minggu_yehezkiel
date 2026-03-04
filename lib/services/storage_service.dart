@@ -7,7 +7,7 @@ class StorageService { // Kelas untuk mengelola penyimpanan file di Firebase Sto
     final pickedFile =
         await picker.pickImage(source: ImageSource.gallery); // Gunakan Image Picker untuk memilih gambar dari galeri, bisa juga menggunakan ImageSource.camera untuk mengambil foto langsung dari kamera
 
-//     if (pickedFile == null) return null;
+    if (pickedFile == null) return null; // Jika tidak ada file yang dipilih, kembalikan null
 
 //     final bytes = await pickedFile.readAsBytes();
 
