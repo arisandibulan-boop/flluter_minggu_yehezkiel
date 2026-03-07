@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import '../services/auth_service.dart'; 
+import '../services/auth_service.dart';
 
 class RegisterScreen extends StatefulWidget {
   // Layar untuk registrasi pengguna baru dengan email dan password
-  const RegisterScreen({super.key}); 
+  const RegisterScreen({super.key});
 
   @override
   State<RegisterScreen> createState() => _RegisterScreenState(); // Buat state untuk RegisterScreen yang akan menangani logika registrasi dan UI
@@ -18,8 +18,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
   bool _isLoading = false;
   bool _obscurePassword = true;
 
-  final _authService =
-      AuthService(); 
+  final _authService = AuthService();
 
   @override
   void dispose() {
@@ -41,6 +40,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
     try {
       // Coba melakukan registrasi dengan memanggil metode register dari AuthService
       await _authService.register(
+        '',
+        '',
         email: _emailController.text,
         password: _passwordController.text,
       );
@@ -71,9 +72,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
     } finally {
       // Set loading state menjadi false setelah proses selesai, baik berhasil maupun gagal
       if (mounted) {
-        setState(
-          () => _isLoading = false,
-        ); 
+        setState(() => _isLoading = false);
       }
     }
   }
@@ -114,9 +113,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         labelText: 'Email',
                         prefixIcon: Icon(Icons.email_outlined),
                       ),
-                      validator: (v) => (v == null || v.isEmpty)
-                          ? 'Email wajib diisi'
-                          : null, 
+                      validator: (v) =>
+                          (v == null || v.isEmpty) ? 'Email wajib diisi' : null,
                     ),
                     const SizedBox(height: 16),
 
@@ -177,7 +175,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         ),
                       ),
                       child:
-                          _isLoading 
+                          _isLoading // Tampilkan indikator loading saat proses registrasi sedang berlangsung, jika tidak tampilkan teks "Daftar Sekarang"
                           ? const SizedBox(
                               width: 20,
                               height: 20,

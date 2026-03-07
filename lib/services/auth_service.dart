@@ -11,7 +11,9 @@ class AuthService {
   Stream<User?> get authStateChanges => _auth.authStateChanges();
 
   // register dengan email dan password
-  Future<UserCredential?> register({
+  Future<UserCredential?> register(
+    String fullName,
+    String username, {
     required String email,
     required String password,
   }) async {
@@ -33,7 +35,7 @@ class AuthService {
     required String password,
   }) async {
     try {
-      final credential = await _auth.signInWithEmailAndPassword( 
+      final credential = await _auth.signInWithEmailAndPassword(
         email: email.trim(),
         password: password,
       );

@@ -1,10 +1,17 @@
-import 'package:cloud_firestore/cloud_firestore.dart'; 
-import '../models/user_model.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 
-class FirestoreService { // Kelas untuk mengelola operasi Firestore, seperti menyimpan data pengguna
-  final _db = FirebaseFirestore.instance;
+class FirestoreService {
 
-  Future<void> saveUser(UserModel user) async { // Fungsi untuk menyimpan data pengguna ke Firestore, menerima objek UserModel sebagai parameter
-    await _db.collection('users').doc(user.uid).set(user.toMap());
+  final FirebaseFirestore _db = FirebaseFirestore.instance;
+  final FirebaseAuth _auth = FirebaseAuth.instance;
+
+  Future<void> updateProfileImage(String imageUrl) async {
+
+    String uid = _auth.currentUser!.uid;
+
+    await _db.collection('users').doc(uid).update({
+      'photoUrl': imageUrl
+    });
   }
 }

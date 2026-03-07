@@ -1,27 +1,73 @@
-import 'package:flutter/material.dart'; // Import Flutter Material package
-import 'package:firebase_core/firebase_core.dart'; // Import Firebase Core untuk inisialisasi Firebase
-import 'package:firebase_auth/firebase_auth.dart'; // Import Firebase Auth untuk autentikasi
-import 'firebase_options.dart'; // Import konfigurasi Firebase yang dihasilkan oleh FlutterFire CLI
-import 'screen/dashboard.dart'; // Import layar dashboard setelah login
-import 'screen/login screen.dart'; // Import layar login
+import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_messaging/firebase_messaging.dart';
+
+import 'firebase_options.dart';
+import 'screen/dashboard.dart';
+import 'screen/login screen.dart';
+
+/// Handler untuk notifikasi saat aplikasi di background
+Future<void> _firebaseMessagingBackgroundHandler(RemoteMessage message) async {
+  await Firebase.initializeApp();
+  debugPrint("Background message: ${message.messageId}");
+}
 
 Future<void> main() async {
-  // Pastikan Flutter binding sudah diinisialisasi sebelum menggunakan Firebase
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Inisialisasi Firebase dengan opsi yang sesuai untuk platform saat ini
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+
+  /// Daftarkan background handler
+  FirebaseMessaging.onBackgroundMessage(_firebaseMessagingBackgroundHandler);
 
   runApp(const MyApp());
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends StatefulWidget {
   const MyApp({super.key});
+
+  @override
+  State<MyApp> createState() => _MyAppState();
+}
+
+class _MyAppState extends State<MyApp> {
+  @override
+  void initState() {
+    super.initState();
+    initFCM();
+  }
+
+  /// Inisialisasi Firebase Cloud Messaging
+  Future<void> initFCM() async {
+    FirebaseMessaging messaging = FirebaseMessaging.instance;
+
+    /// meminta izin notifikasi
+    NotificationSettings settings = await messaging.requestPermission(
+      alert: true,
+      badge: true,
+      sound: true,
+    );
+
+    debugPrint('Permission: ${settings.authorizationStatus}');
+
+    /// ambil token device
+    String? token = await messaging.getToken();
+
+    debugPrint("FCM Token: $token");
+
+    /// notifikasi saat aplikasi terbuka
+    FirebaseMessaging.onMessage.listen((RemoteMessage message) {
+      debugPrint("Notifikasi diterima");
+      debugPrint(message.notification?.title);
+      debugPrint(message.notification?.body);
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Firebase Auth', // Tambah Judul aplikasi
+      title: 'Flutter Firebase Auth',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
@@ -30,28 +76,28 @@ class MyApp extends StatelessWidget {
         ),
         useMaterial3: true,
         inputDecorationTheme: InputDecorationTheme(
-          border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)), 
+          border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
           filled: true,
           fillColor: Colors.grey.shade50,
         ),
       ),
-      // Gunakan StreamBuilder untuk memantau status autentikasi secara real-time
+
+      /// cek status login
       home: StreamBuilder<User?>(
         stream: FirebaseAuth.instance.authStateChanges(),
         builder: (context, snapshot) {
-          // Tampilkan loading indicator saat menunggu status autentikasi
           if (snapshot.connectionState == ConnectionState.waiting) {
             return const Scaffold(
               body: Center(child: CircularProgressIndicator()),
             );
           }
-          // Jika sudah login → tampilkan halaman Dashboard
 
+          /// jika login → dashboard
           if (snapshot.hasData) {
             return const DashboardScreen();
           }
-          // Jika belum login → tampilkan halaman Login
 
+          /// jika belum login
           return const LoginScreen();
         },
       ),
