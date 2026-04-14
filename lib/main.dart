@@ -7,7 +7,7 @@ import 'firebase_options.dart';
 import 'screen/dashboard.dart';
 import 'screen/login screen.dart';
 
-/// Handler untuk notifikasi saat aplikasi di background
+// Handler untuk notifikasi saat aplikasi di background
 Future<void> _firebaseMessagingBackgroundHandler(RemoteMessage message) async {
   await Firebase.initializeApp();
   debugPrint("Background message: ${message.messageId}");
@@ -18,11 +18,14 @@ Future<void> main() async {
 
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
-  /// Daftarkan background handler
+  // Daftarkan background handler
   FirebaseMessaging.onBackgroundMessage(_firebaseMessagingBackgroundHandler);
 
   runApp(const MyApp());
 }
+
+// TAMBAHAN 1 
+final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
 class MyApp extends StatefulWidget {
   const MyApp({super.key});
@@ -38,11 +41,11 @@ class _MyAppState extends State<MyApp> {
     initFCM();
   }
 
-  /// Inisialisasi Firebase Cloud Messaging
+  // Inisialisasi Firebase Cloud Messaging
   Future<void> initFCM() async {
     FirebaseMessaging messaging = FirebaseMessaging.instance;
 
-    /// meminta izin notifikasi
+    // meminta izin notifikasi
     NotificationSettings settings = await messaging.requestPermission(
       alert: true,
       badge: true,
@@ -51,22 +54,62 @@ class _MyAppState extends State<MyApp> {
 
     debugPrint('Permission: ${settings.authorizationStatus}');
 
-    /// ambil token device
+    // ambil token device
     String? token = await messaging.getToken();
 
     debugPrint("FCM Token: $token");
 
-    /// notifikasi saat aplikasi terbuka
+    // notifikasi saat aplikasi terbuka
     FirebaseMessaging.onMessage.listen((RemoteMessage message) {
       debugPrint("Notifikasi diterima");
       debugPrint(message.notification?.title);
       debugPrint(message.notification?.body);
     });
+
+    // TAMBAHAN 2 
+
+    // notif diklik saat app background
+    FirebaseMessaging.onMessageOpenedApp.listen((RemoteMessage message) {
+      _handleMessageOpened(message);
+    });
+
+    // notif diklik saat app terminated
+    RemoteMessage? initialMessage = await FirebaseMessaging.instance
+        .getInitialMessage();
+
+    if (initialMessage != null) {
+      _handleMessageOpened(initialMessage);
+    }
+  }
+
+  // TAMBAHAN 3 
+  void _handleMessageOpened(RemoteMessage message) {
+    final screen = message.data['screen'];
+
+    if (screen == null) return;
+
+    switch (screen) {
+      case 'dashboard':
+        navigatorKey.currentState?.push(
+          MaterialPageRoute(builder: (_) => const DashboardScreen()),
+        );
+        break;
+
+      case 'login':
+        navigatorKey.currentState?.push(
+          MaterialPageRoute(builder: (_) => const LoginScreen()),
+        );
+        break;
+
+      default:
+        debugPrint("Unknown screen: $screen");
+    }
   }
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      navigatorKey: navigatorKey, // tambahkan navigatorKey di MaterialApp
       title: 'Flutter Firebase Auth',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
