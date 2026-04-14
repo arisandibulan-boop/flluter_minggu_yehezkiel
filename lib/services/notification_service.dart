@@ -36,8 +36,8 @@ class FCMService {
     // Tambah Subscribe ke topic broadcast
     await _messaging.subscribeToTopic('all_users');
 
-//     // 5. Listener pesan saat app FOREGROUND
-//     FirebaseMessaging.onMessage.listen(_handleForegroundMessage);
+    // Tambah listener untuk pesan saat app foreground
+    FirebaseMessaging.onMessage.listen(_handleForegroundMessage);
 
 //     // 6. Listener ketika notif di-tap (app background)
 //     FirebaseMessaging.onMessageOpenedApp.listen(_handleMessageOpened);
