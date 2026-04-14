@@ -33,8 +33,8 @@ class FCMService {
     // Tambah setup untuk flutter_local_notifications
     await _setupLocalNotifications();
 
-//     // 4. Subscribe ke topic broadcast
-//     await _messaging.subscribeToTopic('all_users');
+    // Tambah Subscribe ke topic broadcast
+    await _messaging.subscribeToTopic('all_users');
 
 //     // 5. Listener pesan saat app FOREGROUND
 //     FirebaseMessaging.onMessage.listen(_handleForegroundMessage);
