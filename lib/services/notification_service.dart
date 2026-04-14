@@ -9,15 +9,15 @@ final FirebaseMessaging _messaging = FirebaseMessaging.instance;
 final FlutterLocalNotificationsPlugin _localNotif =
     FlutterLocalNotificationsPlugin();
 
-// const String _channelId = 'high_importance_channel';
-// const String _channelName = 'High Importance Notifications';
+const String _channelId = 'high_importance_channel';
+const String _channelName = 'High Importance Notifications';
 
-// // Tambah handler untuk notifikasi saat aplikasi di background
+// Tambah handler untuk notifikasi saat aplikasi di background
 
-// @pragma('vm:entry-point')
-// Future<void> firebaseMessagingBackgroundHandler(RemoteMessage message) async {
-//   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-// }
+@pragma('vm:entry-point')
+Future<void> firebaseMessagingBackgroundHandler(RemoteMessage message) async {
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+}
 
 
 // // Tambah class FCMService untuk mengelola semua logika terkait notifikasi
