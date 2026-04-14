@@ -86,25 +86,25 @@ class FCMService {
         ?.createNotificationChannel(channel);
   }
 
-//   // TAMBAHAN: handler untuk pesan saat app foreground
-//   void _handleForegroundMessage(RemoteMessage message) {
-//     final notif = message.notification;
-//     if (notif == null) return;
+  // Tambah handler untuk menampilkan notifikasi saat app foreground
+  void _handleForegroundMessage(RemoteMessage message) {
+    final notif = message.notification;
+    if (notif == null) return;
 
-//     _localNotif.show(
-//       notif.hashCode,
-//       notif.title,
-//       notif.body,
-//       const NotificationDetails(
-//         android: AndroidNotificationDetails(
-//           _channelId,
-//           _channelName,
-//           importance: Importance.max,
-//           priority: Priority.high,
-//         ),
-//       ),
-//     );
-//   }
+    _localNotif.show(
+      notif.hashCode,
+      notif.title,
+      notif.body,
+      const NotificationDetails(
+        android: AndroidNotificationDetails(
+          _channelId,
+          _channelName,
+          importance: Importance.max,
+          priority: Priority.high,
+        ),
+      ),
+    );
+  }
 
 //   // TAMBAHAN: handler saat notif diklik
 //   void _handleMessageOpened(RemoteMessage message) {
