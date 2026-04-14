@@ -106,8 +106,8 @@ class FCMService {
     );
   }
 
-//   // TAMBAHAN: handler saat notif diklik
-//   void _handleMessageOpened(RemoteMessage message) {
-//     debugPrint('Notification clicked!');
-//   }
-// }
+  // Tambah handler untuk menavigasi saat notifikasi diklik (app background/terminated)
+  void _handleMessageOpened(RemoteMessage message) {
+    debugPrint('Notification clicked!');
+  }
+}
