@@ -39,8 +39,8 @@ class FCMService {
     // Tambah listener untuk pesan saat app foreground
     FirebaseMessaging.onMessage.listen(_handleForegroundMessage);
 
-//     // 6. Listener ketika notif di-tap (app background)
-//     FirebaseMessaging.onMessageOpenedApp.listen(_handleMessageOpened);
+    // Tambah listener untuk pesan saat app background (notif diklik)
+    FirebaseMessaging.onMessageOpenedApp.listen(_handleMessageOpened);
 
 //     // 7. Cek notif dari terminated
 //     final initial = await _messaging.getInitialMessage();
