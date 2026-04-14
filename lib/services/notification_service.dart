@@ -30,8 +30,8 @@ class FCMService {
     // Tambah Minta izin notifikasi
     await _requestPermission();
 
-//     // 3. Setup flutter_local_notifications
-//     await _setupLocalNotifications();
+    // Tambah setup untuk flutter_local_notifications
+    await _setupLocalNotifications();
 
 //     // 4. Subscribe ke topic broadcast
 //     await _messaging.subscribeToTopic('all_users');
