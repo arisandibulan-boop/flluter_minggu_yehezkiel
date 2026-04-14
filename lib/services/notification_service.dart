@@ -47,16 +47,16 @@ class FCMService {
     if (initial != null) _handleMessageOpened(initial);
   }
 
-//   // Tambah fungsi untuk meminta izin notifikasi
-//   Future<void> _requestPermission() async {
-//     final settings = await _messaging.requestPermission(
-//       alert: true,
-//       badge: true,
-//       sound: true,
-//       provisional: false,
-//     );
-//     debugPrint('Auth status: ${settings.authorizationStatus}');
-//   }
+  // Tambah fungsi untuk meminta izin notifikasi
+  Future<void> _requestPermission() async {
+    final settings = await _messaging.requestPermission(
+      alert: true,
+      badge: true,
+      sound: true,
+      provisional: false,
+    );
+    debugPrint('Auth status: ${settings.authorizationStatus}');
+  }
 
 //   // Tambah setup untuk flutter_local_notifications
 //   Future<void> _setupLocalNotifications() async {
