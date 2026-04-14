@@ -27,8 +27,8 @@ class FCMService {
     // TAMBAHAN: register background handler
     FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
 
-//     // 2. Minta izin notifikasi
-//     await _requestPermission();
+    // Tambah Minta izin notifikasi
+    await _requestPermission();
 
 //     // 3. Setup flutter_local_notifications
 //     await _setupLocalNotifications();
