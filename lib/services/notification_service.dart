@@ -23,8 +23,9 @@ Future<void> firebaseMessagingBackgroundHandler(RemoteMessage message) async {
 // Tambah class FCMService untuk mengelola semua logika terkait notifikasi
 class FCMService {
   Future<void> init() async {
-//     // TAMBAHAN: register background handler
-//     FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
+
+    // TAMBAHAN: register background handler
+    FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
 
 //     // 2. Minta izin notifikasi
 //     await _requestPermission();
