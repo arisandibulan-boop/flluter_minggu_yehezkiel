@@ -42,10 +42,10 @@ class FCMService {
     // Tambah listener untuk pesan saat app background (notif diklik)
     FirebaseMessaging.onMessageOpenedApp.listen(_handleMessageOpened);
 
-//     // 7. Cek notif dari terminated
-//     final initial = await _messaging.getInitialMessage();
-//     if (initial != null) _handleMessageOpened(initial);
-//   }
+    // Tambah cek jika aplikasi dibuka dari notifikasi
+    final initial = await _messaging.getInitialMessage();
+    if (initial != null) _handleMessageOpened(initial);
+  }
 
 //   // Tambah fungsi untuk meminta izin notifikasi
 //   Future<void> _requestPermission() async {
