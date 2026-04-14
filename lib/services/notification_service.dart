@@ -58,33 +58,33 @@ class FCMService {
     debugPrint('Auth status: ${settings.authorizationStatus}');
   }
 
-//   // Tambah setup untuk flutter_local_notifications
-//   Future<void> _setupLocalNotifications() async {
-//     const androidSettings = AndroidInitializationSettings(
-//       '@drawable/ic_notification',
-//     );
-//     const iosSettings = DarwinInitializationSettings(
-//       requestAlertPermission: true,
-//       requestBadgePermission: true,
-//       requestSoundPermission: true,
-//     );
-//     await _localNotif.initialize(
-//       const InitializationSettings(android: androidSettings, iOS: iosSettings),
-//     );
+  // Tambah setup untuk flutter_local_notifications
+  Future<void> _setupLocalNotifications() async {
+    const androidSettings = AndroidInitializationSettings(
+      '@drawable/ic_notification',
+    );
+    const iosSettings = DarwinInitializationSettings(
+      requestAlertPermission: true,
+      requestBadgePermission: true,
+      requestSoundPermission: true,
+    );
+    await _localNotif.initialize(
+      const InitializationSettings(android: androidSettings, iOS: iosSettings),
+    );
 
-//     const channel = AndroidNotificationChannel(
-//       _channelId,
-//       _channelName,
-//       importance: Importance.max,
-//       playSound: true,
-//     );
+    const channel = AndroidNotificationChannel(
+      _channelId,
+      _channelName,
+      importance: Importance.max,
+      playSound: true,
+    );
 
-//     await _localNotif
-//         .resolvePlatformSpecificImplementation<
-//           AndroidFlutterLocalNotificationsPlugin
-//         >()
-//         ?.createNotificationChannel(channel);
-//   }
+    await _localNotif
+        .resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin
+        >()
+        ?.createNotificationChannel(channel);
+  }
 
 //   // TAMBAHAN: handler untuk pesan saat app foreground
 //   void _handleForegroundMessage(RemoteMessage message) {
